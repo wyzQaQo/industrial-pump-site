@@ -1,0 +1,189 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  /* ── Industrial Pump Design System ─────────────── */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* Brand colors */
+  --color-brand-orange: #e85c1a;
+  --color-brand-blue: #1a8fe8;
+  --color-brand-orange-hover: #d14e0f;
+  --color-brand-blue-hover: #0f7ad4;
+
+  /* Industrial palette */
+  --color-bg-deep: #080c10;
+  --color-bg-surface: #0d1318;
+  --color-bg-card: #111a24;
+  --color-bg-elevated: #162030;
+  --color-border-subtle: #1a2438;
+  --color-border-default: #243048;
+  --color-border-strong: #2d3d54;
+
+  --color-text-primary: #e8f0f8;
+  --color-text-secondary: #8ba0b4;
+  --color-text-muted: #4d6070;
+  --color-text-accent: #e85c1a;
+
+  /* shadcn mappings */
+  --background: #080c10;
+  --foreground: #e8f0f8;
+  --card: #111a24;
+  --card-foreground: #e8f0f8;
+  --popover: #111a24;
+  --popover-foreground: #e8f0f8;
+  --primary: #e85c1a;
+  --primary-foreground: #ffffff;
+  --secondary: #1a8fe8;
+  --secondary-foreground: #ffffff;
+  --muted: #111a24;
+  --muted-foreground: #8ba0b4;
+  --accent: #1a2438;
+  --accent-foreground: #e8f0f8;
+  --destructive: #ef4444;
+  --border: #1a2438;
+  --input: #1a2438;
+  --ring: #e85c1a;
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-geist-sans);
+
+  --radius: 0.375rem;
+  --radius-lg: 0.75rem;
+
+  --color-sidebar-ring: #1a2438;
+  --color-sidebar-border: #1a2438;
+  --color-sidebar-accent-foreground: #e8f0f8;
+  --color-sidebar-accent: #1a2438;
+  --color-sidebar-primary-foreground: #ffffff;
+  --color-sidebar-primary: #e85c1a;
+  --color-sidebar-foreground: #8ba0b4;
+  --color-sidebar: #111a24;
+  --color-chart-1: #e85c1a;
+  --color-chart-2: #1a8fe8;
+  --color-chart-3: #f59e0b;
+  --color-chart-4: #10b981;
+  --color-chart-5: #8b5cf6;
+}
+
+:root {
+  --background: #080c10;
+  --foreground: #e8f0f8;
+  --card: #111a24;
+  --card-foreground: #e8f0f8;
+  --popover: #111a24;
+  --popover-foreground: #e8f0f8;
+  --primary: #e85c1a;
+  --primary-foreground: #ffffff;
+  --secondary: #1a8fe8;
+  --secondary-foreground: #ffffff;
+  --muted: #111a24;
+  --muted-foreground: #8ba0b4;
+  --accent: #1a2438;
+  --accent-foreground: #e8f0f8;
+  --destructive: #ef4444;
+  --border: #1a2438;
+  --input: #1a2438;
+  --ring: #e85c1a;
+}
+
+.dark {
+  --background: #080c10;
+  --foreground: #e8f0f8;
+  --card: #111a24;
+  --card-foreground: #e8f0f8;
+  --popover: #111a24;
+  --popover-foreground: #e8f0f8;
+  --primary: #e85c1a;
+  --primary-foreground: #ffffff;
+  --secondary: #1a8fe8;
+  --secondary-foreground: #ffffff;
+  --muted: #111a24;
+  --muted-foreground: #8ba0b4;
+  --accent: #1a2438;
+  --accent-foreground: #e8f0f8;
+  --destructive: #ef4444;
+  --border: #1a2438;
+  --input: #1a2438;
+  --ring: #e85c1a;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+    outline-color: color-mix(in oklch, var(--ring) 50%, transparent);
+  }
+
+  html {
+    @apply h-full font-sans antialiased;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground min-h-full;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #080c10;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #243048;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #e85c1a;
+  }
+
+  /* Selection */
+  ::selection {
+    background: rgba(232, 92, 26, 0.3);
+    color: #e8f0f8;
+  }
+
+  /* ── PDP scan line animation ── */
+  @keyframes scan {
+    0%   { top: -2px; opacity: 0; }
+    2%   { opacity: 1; }
+    98%  { opacity: 1; }
+    100% { top: 100%; opacity: 0; }
+  }
+  .animate-scan {
+    animation: scan 4s ease-in-out infinite;
+  }
+
+  /* Marquee animation for header bar */
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+}
+
+/* ── Industrial utility classes ────────────────── */
+@utility industrial-glow {
+  box-shadow: 0 0 20px rgba(232, 92, 26, 0.15);
+}
+
+@utility text-gradient-orange {
+  background: linear-gradient(135deg, #e85c1a, #f59e0b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@utility bg-industrial {
+  background-color: #080c10;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(232, 92, 26, 0.08), transparent),
+    radial-gradient(ellipse 60% 40% at 80% 50%, rgba(26, 143, 232, 0.05), transparent);
+}
