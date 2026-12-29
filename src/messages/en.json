@@ -1,0 +1,372 @@
+{
+  "locale": "en",
+  "brand": {
+    "name": "100Pumps",
+    "tagline": "Slurry & Ceramic Pumps",
+    "marquee": "SiC Ceramic-Lined Lithium Brine Pumps • Warman AH/HH/GH Interchangeable Wet Ends • A05 27% Cr High-Chrome Iron • ISO 9001 Quality Control • 24h Engineering RFQ",
+    "trademarkDisclaimer": "Warman is a registered trademark of Weir Minerals. Model designations are used solely for dimensional compatibility reference.",
+    "whatsappPrefill": "Hello 100Pumps engineering team, I need a quotation for slurry / ceramic-lined pumps."
+  },
+  "nav": {
+    "pumps": "Pumps",
+    "pumpsCeramic": "SiC Ceramic-Lined (SC)",
+    "pumpsAH": "Slurry Pumps (AH)",
+    "pumpsHH": "High Head (HH)",
+    "pumpsGH": "Gravel & Dredge (GH)",
+    "pumpsSP": "Vertical Sump (SP)",
+    "solutions": "Solutions",
+    "parts": "Wear Parts",
+    "partsCeramic": "SiC Ceramic Wet Ends",
+    "partsImpellers": "Impellers (A05 / R55)",
+    "partsLiners": "Volute Liners",
+    "partsSeals": "Shafts & Seals",
+    "industries": "Industries",
+    "resources": "Resources",
+    "about": "About",
+    "factory": "Manufacturing",
+    "contact": "Contact",
+    "downloadCatalog": "Technical Library",
+    "requestQuote": "Request Quote",
+    "home": "Home",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "languageLabel": "Switch language"
+  },
+  "meta": {
+    "homeTitle": "Heavy-Duty Slurry & SiC Ceramic Pumps | 100Pumps",
+    "homeDesc": "Factory-direct slurry pumps, Warman AH/HH/GH equivalents, and SiC ceramic-lined lithium brine & hydrometallurgy pumps. ISO 9001 QC. 24h quotes.",
+    "pumpsTitle": "Slurry & SiC Ceramic-Lined Pump Catalog | 100Pumps",
+    "pumpsDesc": "Compare AH, HH, GH, SP slurry pumps and SC silicon carbide ceramic pumps for lithium brine, acid leach, mining, and dredging duties. Full specs.",
+    "partsTitle": "OEM Slurry Pump Wear Parts & SiC Ceramic Kits | 100Pumps",
+    "partsDesc": "Interchangeable A05 high-chrome impellers, volute liners, R55 rubber parts, and sintered SiC ceramic wet ends. Direct metallurgical QC & dispatch.",
+    "solutionsTitle": "Mining, Lithium Brine & Hydrometallurgy Pumps | 100Pumps",
+    "solutionsDesc": "Application-matched slurry pump systems for DLE lithium brine, HPAL acid leaching, gold and copper concentrators, coal washing, and river dredging.",
+    "industriesTitle": "Industrial Slurry Pump Applications & Sectors | 100Pumps",
+    "industriesDesc": "Engineering selection for lithium brine extraction, hydrometallurgy, metal mining, dredging, power plant FGD ash, and quarry aggregate processing.",
+    "resourcesTitle": "Slurry Pump Curves, Selection Guides & Specs | 100Pumps",
+    "resourcesDesc": "Access pump H-Q performance curves, A05 vs R55 vs SiC ceramic material selection tables, installation checklists, and cross-reference part guides.",
+    "aboutTitle": "About 100Pumps | Slurry & Ceramic Pump Engineering",
+    "aboutDesc": "How 100Pumps engineers heavy-duty chrome iron and silicon carbide ceramic slurry pumps with spectrometer checks and ISO 9906 hydraulic bench tests.",
+    "factoryTitle": "Foundry, CNC Machining & Ceramic Lining Lab | 100Pumps",
+    "factoryDesc": "Inside our slurry pump production workflow: induction foundry, 5-axis CNC machining, SiC ceramic bonding, hardness checks, and hydraulic testing.",
+    "contactTitle": "Request Slurry Pump Engineering Quote (24h) | 100Pumps",
+    "contactDesc": "Submit flow, head, pH, slurry SG, or OEM part code to sales@100pumps.com or WhatsApp +1 (786) 408-2951 for a full engineering quote within 24 hours.",
+    "privacyTitle": "Privacy Policy | 100Pumps",
+    "privacyDesc": "How 100Pumps collects, protects, and uses technical RFQ and contact information submitted on 100pumps.com.",
+    "termsTitle": "Terms of Service | 100Pumps",
+    "termsDesc": "Commercial terms, specification disclaimers, and warranty conditions governing inquiries and pump supply from 100Pumps."
+  },
+  "hero": {
+    "eyebrow": "Direct Industrial Pump Engineering",
+    "titleLead": "Heavy-Duty",
+    "titleAccent": "Slurry & SiC Ceramic",
+    "titleEnd": "Industrial Pumps",
+    "subtitle": "Warman-interchangeable AH/HH/GH slurry pumps plus new SC-Series Silicon Carbide ceramic-lined pumps engineered for lithium brine extraction (DLE) and acid hydrometallurgy.",
+    "ctaPrimary": "Request Engineering Quote",
+    "ctaSecondary": "Explore Ceramic & Slurry Catalog",
+    "heroImageAlt": "Heavy-duty horizontal centrifugal slurry pump assembly with armored split casing on industrial skid",
+    "stats": [
+      { "value": "pH 0.5–14", "label": "SiC Ceramic Range" },
+      { "value": "HRC 58–63", "label": "A05 High Chrome" },
+      { "value": "100%", "label": "OEM Fit Check" },
+      { "value": "24h", "label": "RFQ Turnaround" }
+    ]
+  },
+  "blueOceanBanner": {
+    "badge": "New Specialized Line",
+    "title": "Lithium Brine & Hydrometallurgy Ceramic-Lined Slurry Pumps",
+    "subtitle": "Reaction-bonded & sintered SiC wet ends outlast duplex steel and rubber in high-chloride salar brines (250,000 ppm TDS), DLE sorbent loops, and HPAL/SX-EW sulfuric acid slurries.",
+    "cta": "View SC Ceramic Series",
+    "highlights": [
+      "Mohs 9.2 Silicon Carbide abrasion resistance",
+      "Full corrosion immunity across pH 0.5–14",
+      "Zero metallic wetted-part contact option",
+      "Double SiC/SiC cartridge seal with FFKM elastomers"
+    ]
+  },
+  "sections": {
+    "productsEyebrow": "Product Portfolio",
+    "productsTitle": "Ceramic-Lined &",
+    "productsTitleAccent": "Heavy-Duty Slurry Pumps",
+    "productsDesc": "Engineered for continuous 24/7 mineral processing, lithium brine extraction, dredging, and tailings transport. Every wet end undergoes dimensional and hydraulic verification.",
+    "viewAllModels": "Browse All 12 Core Pump Models",
+    "solutionsEyebrow": "Process Solutions",
+    "solutionsTitle": "Engineered for",
+    "solutionsTitleAccent": "Abrasive & Corrosive Duties",
+    "solutionsDesc": "Match pump metallurgy or SiC ceramic linings to particle hardness, slurry specific gravity, chloride concentration, and operating temperature.",
+    "pdpEyebrow": "Featured Engineering Profile — 6/4E-SC",
+    "pdpTitleAccent": "6/4E-SC",
+    "pdpTitleRest": "Lithium Brine SiC Ceramic Slurry Pump",
+    "pdpDesc": "Purpose-built for Direct Lithium Extraction (DLE) brine feed, spodumene acid-leach circuits, and corrosive salt slurries where high-chrome iron suffers rapid chloride pitting.",
+    "pdpCurveTitle": "Hydraulic H-Q Performance Curve",
+    "pdpSpecTitle": "Key Engineering Parameters",
+    "pdpInspectCta": "Open Full Technical Datasheet",
+    "trustEyebrow": "Quality & Metallurgy Control",
+    "trustTitle": "Verified",
+    "trustTitleAccent": "Process Reliability",
+    "trustDesc": "Every casting and sintered ceramic liner is verified prior to assembly through documented metallurgical, dimensional, and hydraulic bench testing.",
+    "partsEyebrow": "Interchangeable Spares",
+    "partsTitle": "High-Chrome & SiC",
+    "partsTitleAccent": "Wear Parts",
+    "partsDesc": "Direct-fit impellers, volute liners, throatbushes, alloy shafts, and cartridge mechanical seals mapped to standard OEM part numbers.",
+    "viewAllParts": "View Complete Wear Parts Catalog",
+    "faqTitle": "Engineering Selection FAQ",
+    "faqSubtitle": "Practical guidance for selecting between A05 high-chrome iron, R55 natural rubber, and sintered SiC ceramic wet ends."
+  },
+  "trustMetrics": [
+    { "value": "A05 / SiC", "label": "In-House Material Verification" },
+    { "value": "ISO 9906", "label": "Hydraulic Bench Test Protocol" },
+    { "value": "27% Cr", "label": "Spectrometer Verified Alloy" },
+    { "value": "Mohs 9.2", "label": "SiC Ceramic Liner Hardness" },
+    { "value": "100%", "label": "Dimensional Fit Inspection" },
+    { "value": "24 Hours", "label": "Technical Proposal Delivery" }
+  ],
+  "faqItems": [
+    {
+      "q": "When should I select a SiC ceramic-lined pump instead of A05 high-chrome iron?",
+      "a": "Choose reaction-bonded or sintered Silicon Carbide (SC series) whenever your slurry combines sharp abrasive solids with low pH (<4.5), high chlorides (such as lithium salar brines up to 250,000 ppm TDS), or oxidizing acids. High-chrome A05 excels in neutral-to-alkaline ore slurries (pH 5–12), whereas SiC eliminates galvanic corrosion while delivering Mohs 9.2 wear life."
+    },
+    {
+      "q": "Are 100Pumps AH, HH, GH, and SP wet-end spares dimensionally interchangeable with Warman units?",
+      "a": "Yes. Impellers, volute liners, throatbushes, frame plate liner inserts, and shaft sleeves are CNC-machined to match OEM envelope tolerances and verified on CMM gauges prior to shipment."
+    },
+    {
+      "q": "What operating data is required for accurate pump sizing and quotation?",
+      "a": "Provide target flow rate (m³/h), total dynamic head (m), slurry specific gravity (SG), solids concentration (% by weight), maximum particle size (mm), fluid pH, chloride/acid chemistry, and temperature (°C). Our engineers return an H-Q curve match and material proposal within 24 hours."
+    },
+    {
+      "q": "What shaft sealing options are available for corrosive lithium brine and acid slurries?",
+      "a": "We supply double cartridge SiC/SiC mechanical seals with Plan 52/53A barrier flush and FFKM or FKM elastomers for zero-leakage chemical containment, alongside expeller dry-seal and gland-packing assemblies for standard mining tailings."
+    }
+  ],
+  "cta": {
+    "headline": "Send your slurry parameters or OEM part code.",
+    "subheadline": "Receive a matched pump proposal within 24 hours.",
+    "desc": "Share your flow, head, fluid chemistry, or Warman part reference. Our application engineers provide hydraulic sizing, metallurgy selection, pricing, and delivery schedules.",
+    "btnRfq": "Submit Engineering RFQ",
+    "btnEmail": "Email sales@100pumps.com",
+    "btnWhatsapp": "WhatsApp +1 (786) 408-2951",
+    "badges": [
+      "24-Hour Engineering Response",
+      "Hydraulic Curve Sizing Included",
+      "Direct Export Packaging",
+      "Confidential Technical Review"
+    ]
+  },
+  "labels": {
+    "flow": "Max Flow",
+    "head": "Max Head",
+    "inlet": "Inlet",
+    "outlet": "Outlet",
+    "speed": "Max Speed",
+    "materials": "Wet-End Materials",
+    "phRange": "pH Operating Range",
+    "maxTemp": "Max Temperature",
+    "recommended": "Recommended",
+    "fits": "Compatible Models",
+    "challenges": "Process Challenges",
+    "benefits": "Engineering Advantages",
+    "specsTitle": "Technical Specifications",
+    "applicationsTitle": "Target Applications",
+    "selectionGuide": "Material & Selection Notes",
+    "inStock": "Built to Order & Core Stock",
+    "blueOceanTag": "Blue Ocean Ceramic Series",
+    "modelsCount": "models",
+    "allSeries": "All Series",
+    "requestModelQuote": "Request Quote & Curve for",
+    "getPriceLeadTime": "Get Price & Lead Time",
+    "backToCatalog": "Back to Pump Catalog"
+  },
+  "materialMatrix": {
+    "title": "Wet-End Material Selection Guide",
+    "subtitle": "Engineering comparison across primary slurry pump lining technologies.",
+    "cols": ["Material", "Hardness", "pH Window", "Chloride / Acid", "Best Duty"],
+    "rows": [
+      ["SiC Ceramic (SC Series)", "Mohs 9.2", "pH 0.5–14", "Immune (up to 250k ppm TDS)", "Lithium brine (DLE), HPAL/SX-EW acid leach, fine silica tailings"],
+      ["A05 High Chrome (27% Cr)", "HRC 58–63", "pH 5–12", "Moderate (avoid low pH + Cl⁻)", "Gold/copper grinding discharge, iron ore, cyclone feed, coarse gravel"],
+      ["R55 Natural Rubber", "55 ± 5 Shore A", "pH 3–11", "Good chemical resistance (<75 °C)", "Fine abrasive slurries, flotation feed, coal fines, limestone FGD"],
+      ["Duplex 2507 / CD4MCu", "260–310 HB", "pH 1–13", "High pitting resistance (PREN >40)", "Corrosive chemical process slurries, phosphoric acid, high-temp brine"]
+    ]
+  },
+  "contact": {
+    "eyebrow": "Direct Engineering Desk",
+    "title": "Request a",
+    "titleAccent": "Technical Quotation",
+    "subtitle": "Submit your slurry duty or OEM part number. Our pump engineers respond within 24 hours with hydraulic sizing, material recommendations, and EXW/FOB/CIF pricing.",
+    "formTitle": "Technical RFQ Form",
+    "name": "Full Name *",
+    "namePh": "Alex Morgan",
+    "nameErr": "Please enter your full name.",
+    "company": "Company / Plant *",
+    "companyPh": "Atacama Lithium Processing SpA",
+    "companyErr": "Please enter your company or project name.",
+    "email": "Work Email *",
+    "emailPh": "engineering@plant-domain.com",
+    "emailErr": "Enter a valid business email address.",
+    "phone": "Phone / WhatsApp",
+    "phonePh": "+1 (786) 408-2951",
+    "country": "Project Country",
+    "countryPh": "Chile / Germany / Brazil / Australia",
+    "model": "Pump Model or OEM Part Code",
+    "modelPh": "e.g. 6/4E-SC Ceramic, 8/6E-AH, F6147A05",
+    "reqs": "Slurry & Duty Requirements *",
+    "reqsPh": "Flow rate (m³/h), head (m), slurry SG, solids %, pH, chloride/acid composition, temperature (°C), quantity...",
+    "reqsErr": "Please describe your flow, head, or part code requirements.",
+    "submit": "Submit Technical RFQ",
+    "sending": "Preparing Inquiry...",
+    "sentTitle": "Technical Inquiry Recorded",
+    "sentDesc": "Thank you. To expedite your quotation immediately, click below to dispatch your filled specification via email or WhatsApp directly to our engineering desk.",
+    "openMail": "Send via Email (sales@100pumps.com)",
+    "openWa": "Send via WhatsApp (+1 (786) 408-2951)",
+    "directTitle": "Direct Engineering Channels",
+    "emailLabel": "Engineering Sales Email",
+    "whatsappLabel": "WhatsApp Direct Desk",
+    "whatsappStatus": "Fast response · Engineering support",
+    "workflowTitle": "Quotation Workflow",
+    "workflowSteps": [
+      "Duty & slurry chemistry review by an application engineer",
+      "Hydraulic H-Q curve matching and wet-end material check",
+      "Formal quotation with drawings, lead time, and Incoterms within 24h",
+      "Inspection plan (material cert + ISO 9906 test) upon order"
+    ]
+  },
+  "popover": {
+    "buttonLabel": "Quick Inquiry",
+    "title": "Quick Pump Inquiry",
+    "subtitle": "Direct access to 100Pumps engineering sales",
+    "emailCta": "Email sales@100pumps.com",
+    "waCta": "WhatsApp +1 (786) 408-2951",
+    "divider": "Or leave quick duty specs",
+    "emailPlaceholder": "Your work email *",
+    "modelPlaceholder": "Model / Part code (e.g. 6/4E-SC)",
+    "notePlaceholder": "Flow (m³/h), head (m), pH or slurry type *",
+    "submit": "Send Quick Inquiry",
+    "sentNote": "Ready — click Email or WhatsApp above to dispatch immediately.",
+    "close": "Close quick inquiry"
+  },
+  "footer": {
+    "desc": "Factory-direct engineering and supply of Warman-interchangeable slurry pumps, high-chrome iron wear parts, and SiC ceramic-lined pumps for lithium brine and hydrometallurgy.",
+    "colProducts": "Pump Series",
+    "colParts": "Wear Parts",
+    "colSolutions": "Applications",
+    "colContact": "Direct Contact",
+    "copyright": "100Pumps Industrial. All rights reserved.",
+    "allModels": "All Pump Models →",
+    "allParts": "Complete Parts Catalog →",
+    "allSolutions": "All Industry Solutions →",
+    "location": "Global Export & Engineering Logistics"
+  },
+  "about": {
+    "eyebrow": "Engineering & Metallurgy",
+    "title": "About",
+    "titleAccent": "100Pumps",
+    "intro": "100Pumps supplies heavy-duty centrifugal slurry pumps, SiC ceramic-lined hydrometallurgy pumps, and precision-machined wear parts engineered for continuous abrasion and corrosion service.",
+    "storyTitle": "Built for Uptime in Severe Slurry Service",
+    "storyParagraphs": [
+      "Mine concentrators, lithium brine operators, and dredging contractors face the same operational bottleneck: premature wet-end failure from combined abrasion and chemical attack.",
+      "Our engineering workflow starts with metallurgy and ceramic formulation. High-chrome A05 castings are verified via optical emission spectrometry for 26–28% Cr content and heat-treated to HRC 58–63. For acid-leach and high-chloride lithium brines, our SC-series reaction-bonded and sintered Silicon Carbide wet ends provide Mohs 9.2 hardness with pH 0.5–14 chemical immunity.",
+      "Every completed pump assembly and replacement wet-end part undergoes dimensional inspection against OEM envelope tolerances and hydraulic performance verification on our closed-loop test bench."
+    ],
+    "storyPunch": "Engineered wet ends. Documented metallurgy. Reliable uptime.",
+    "qaTitle": "Quality Control Standards",
+    "qaItems": [
+      { "title": "ISO 9001 Quality System", "desc": "Documented heat-number traceability from melt to crated shipment." },
+      { "title": "ISO 9906 Hydraulic Testing", "desc": "Flow, head, power, and efficiency verification before dispatch." },
+      { "title": "Spectrometer & Hardness QC", "desc": "Verified Cr/Mo/Ni chemistry and Rockwell / Brinell checks on every batch." },
+      { "title": "SiC Ceramic Bond Integrity", "desc": "Ultrasonic and pressure verification for armored ceramic-lined volutes." }
+    ],
+    "ctaTitle": "Inspect Our Manufacturing Workflow",
+    "ctaDesc": "Review our foundry casting, CNC machining, ceramic sintering/lining, and hydraulic test bay processes.",
+    "ctaBtn": "Explore Manufacturing →"
+  },
+  "factory": {
+    "eyebrow": "Production & Quality Verification",
+    "title": "Manufacturing",
+    "titleAccent": "& Test Workflow",
+    "intro": "Transparency at every stage — from induction foundry melts and SiC ceramic liner bonding to 5-axis CNC machining and closed-loop hydraulic testing.",
+    "imageAlt": "CNC machining and heavy-duty centrifugal slurry pump assembly bay",
+    "stages": [
+      {
+        "title": "Induction Foundry & Alloy Control",
+        "desc": "Casting of A05 (27% Cr) high-chrome white iron, A49 corrosion-resistant alloy, ductile iron armored casings, and duplex stainless steel wet ends with spectrometer melt checks.",
+        "specs": ["26–28% Cr spectrometer check", "Controlled heat treatment", "Full heat-number traceability"]
+      },
+      {
+        "title": "SiC Ceramic Wet-End Integration",
+        "desc": "Reaction-bonded (SiSiC) and sintered Silicon Carbide ceramic liners precision-bonded into ductile iron split casings for lithium brine and acid hydrometallurgy.",
+        "specs": ["Mohs 9.2 ceramic hardness", "pH 0.5–14 acid/brine immunity", "Thermal shock rated ΔT 120 °C"]
+      },
+      {
+        "title": "CNC Machining & Fit Gauging",
+        "desc": "Multi-axis CNC turning and milling of impellers, shaft sleeves, bearing housings, and mating flanges to ensure 100% bolt-in OEM interchangeability.",
+        "specs": ["ISO 2768-mK tolerance checks", "Dynamic impeller balancing", "Shaft runout < 0.02 mm/m"]
+      },
+      {
+        "title": "Metallurgy & NDT Inspection",
+        "desc": "Batch verification combining Rockwell/Brinell hardness gauges, ultrasonic wall-thickness scans, dye-penetrant weld checks, and hydrostatic casing tests.",
+        "specs": ["A05 hardness HRC 58–63", "1.5× hydrostatic pressure test", "Digital inspection dossier"]
+      },
+      {
+        "title": "Hydraulic Test Bench",
+        "desc": "Closed-loop performance verification recording head-capacity (H-Q), shaft power, efficiency, and vibration readings in accordance with ISO 9906 test procedures.",
+        "specs": ["Digital H-Q curve printout", "Bearing temp & vibration check", "Pre-shipment witness available"]
+      },
+      {
+        "title": "Export Crating & Global Dispatch",
+        "desc": "Anti-corrosion VCI wrapping, flanged port covers, and ISPM-15 fumigated plywood or steel skid crating tailored for ocean and air freight.",
+        "specs": ["ISPM-15 export crating", "Complete packing & MTC dossier", "Emergency air-freight spares"]
+      }
+    ],
+    "auditTitle": "Request Inspection Reports or Video Witness Testing",
+    "auditDesc": "We welcome third-party pre-shipment inspections and live video witnessing of hydraulic bench tests and dimensional checks.",
+    "auditBtn": "Schedule Technical Review"
+  },
+  "resources": {
+    "eyebrow": "Engineering Documentation",
+    "title": "Technical",
+    "titleAccent": "Resources",
+    "intro": "Engineering references for pump selection, material compatibility in lithium brine and mineral slurries, hydraulic curve sizing, and preventive maintenance.",
+    "requestPacket": "Request PDF Pack",
+    "groups": [
+      {
+        "category": "Pump Series Datasheets",
+        "items": [
+          { "name": "SC Ceramic-Lined Series Guide", "desc": "SiC ceramic pump specs for lithium brine (DLE) and acid leach", "meta": "Datasheet · SC Series" },
+          { "name": "AH Heavy-Duty Slurry Catalog", "desc": "Full AH frame dimensions, H-Q envelopes, and parts breakdown", "meta": "Catalog · AH Series" },
+          { "name": "HH High-Head Pipeline Specs", "desc": "Multi-stage capable high-pressure tailings transfer data", "meta": "Datasheet · HH Series" },
+          { "name": "GH Gravel & SP Sump Overview", "desc": "Large-passage dredging and vertical sump configurations", "meta": "Catalog · GH & SP" }
+        ]
+      },
+      {
+        "category": "Selection & Cross-Reference",
+        "items": [
+          { "name": "A05 vs R55 vs SiC Ceramic Matrix", "desc": "pH, chloride TDS, particle sharpness, and temperature limits", "meta": "Engineering Guide" },
+          { "name": "OEM Part Number Cross-Reference", "desc": "Impeller, volute liner, throatbush, and seal code mapping", "meta": "Reference Sheet" },
+          { "name": "Slurry Specific Gravity & Friction Sizing", "desc": "Step-by-step TDH and derating calculation worksheet", "meta": "Sizing Guide" },
+          { "name": "Cartridge Mechanical Seal Selection", "desc": "API Plan 52/53A barrier flush setups for brine & acid pumps", "meta": "Seal Guide" }
+        ]
+      }
+    ],
+    "ctaTitle": "Need Certified Material Reports or CAD Outline Drawings?",
+    "ctaDesc": "Request 2D/3D STEP outline drawings, H-Q curves at your exact RPM, and EN 10204 3.1 material test certificates directly from our engineering desk.",
+    "ctaBtn": "Request Engineering Pack"
+  },
+  "industriesPage": {
+    "eyebrow": "Sector Engineering",
+    "title": "Industries",
+    "titleAccent": "We Serve",
+    "intro": "From South American lithium salars and hydrometallurgical refineries to hard-rock mines and marine dredging fleets, our pumps are configured for severe abrasion and corrosion.",
+    "ctaTitle": "Need Application Sizing for Your Process Slurry?",
+    "ctaDesc": "Share your slurry chemistry, solids percentage, and head requirements for an unbiased material and hydraulic recommendation.",
+    "ctaBtn": "Request Application Review"
+  },
+  "legal": {
+    "updated": "Last updated: December 2026",
+    "privacyIntro": "When you submit a Request for Quote (RFQ) or contact inquiry on 100pumps.com, we collect only the contact and engineering details you provide (name, company, business email, phone/WhatsApp, project country, and technical pump specifications).",
+    "privacyUse": "Your information is used strictly to prepare technical proposals, coordinate engineering follow-up, and fulfill supply orders. We never sell or rent your data to third parties.",
+    "privacyContact": "To access, update, or delete your inquiry records, email sales@100pumps.com or message +1 (786) 408-2951.",
+    "termsIntro": "All specifications, hydraulic curves, and material tables published on 100pumps.com are provided for engineering reference. Final operating limits and dimensional drawings are confirmed in your formal quotation and Proforma Invoice.",
+    "termsIp": "Warman is a registered trademark of Weir Minerals. Compatibility references on 100pumps.com indicate dimensional interchangeability only and do not imply OEM affiliation.",
+    "termsContact": "For commercial or warranty inquiries, contact sales@100pumps.com or WhatsApp +1 (786) 408-2951."
+  }
+}

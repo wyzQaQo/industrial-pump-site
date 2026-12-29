@@ -1,0 +1,372 @@
+{
+  "locale": "es",
+  "brand": {
+    "name": "100Pumps",
+    "tagline": "Bombas de Lodos y Cerámica",
+    "marquee": "Bombas Cerámicas SiC para Salmuera de Litio • Repuestos Compatibles Warman AH/HH/GH • Hierro Alto Cromo A05 (27 % Cr) • Control ISO 9001 • Cotización en 24 h",
+    "trademarkDisclaimer": "Warman es una marca registrada de Weir Minerals. Las referencias de modelo se utilizan únicamente para identificar compatibilidad dimensional.",
+    "whatsappPrefill": "Hola equipo técnico de 100Pumps, necesito una cotización para bombas de lodos / bombas revestidas en cerámica SiC."
+  },
+  "nav": {
+    "pumps": "Bombas",
+    "pumpsCeramic": "Cerámica SiC (SC)",
+    "pumpsAH": "Bombas de Lodos (AH)",
+    "pumpsHH": "Alta Presión (HH)",
+    "pumpsGH": "Grava y Dragado (GH)",
+    "pumpsSP": "Sumergibles (SP)",
+    "solutions": "Soluciones",
+    "parts": "Repuestos",
+    "partsCeramic": "Partes Húmedas SiC",
+    "partsImpellers": "Impulsores (A05 / R55)",
+    "partsLiners": "Volutas y Revestimientos",
+    "partsSeals": "Ejes y Sellos",
+    "industries": "Industrias",
+    "resources": "Recursos",
+    "about": "Nosotros",
+    "factory": "Fabricación",
+    "contact": "Contacto",
+    "downloadCatalog": "Biblioteca Técnica",
+    "requestQuote": "Solicitar Cotización",
+    "home": "Inicio",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio",
+    "languageLabel": "Cambiar idioma"
+  },
+  "meta": {
+    "homeTitle": "Bombas de Lodos y Cerámica SiC para Minería | 100Pumps",
+    "homeDesc": "Bombas centrífugas de lodos AH/HH/GH y bombas revestidas en carburo de silicio (SiC) para salmuera de litio e hidrometalurgia. Cotización técnica en 24 h.",
+    "pumpsTitle": "Catálogo de Bombas de Lodos y Cerámica SiC | 100Pumps",
+    "pumpsDesc": "Compare bombas de lodos AH, HH, GH, SP y serie SC con revestimiento cerámico SiC para salmuera de litio, lixiviación ácida, minería y dragado industrial.",
+    "partsTitle": "Repuestos de Desgaste y Kits Cerámicos SiC | 100Pumps",
+    "partsDesc": "Impulsores de alto cromo A05, volutas, revestimientos de caucho R55 y partes húmedas en cerámica SiC con intercambio dimensional y control metalúrgico.",
+    "solutionsTitle": "Soluciones de Bombeo: Litio, Minería y Dragado | 100Pumps",
+    "solutionsDesc": "Sistemas de bombeo de lodos para extracción directa de litio (DLE), lixiviación HPAL/SX-EW, concentradoras de cobre y oro, carbón y dragado fluvial.",
+    "industriesTitle": "Industrias y Aplicaciones de Bombas de Lodos | 100Pumps",
+    "industriesDesc": "Ingeniería de selección para salares de litio, hidrometalurgia ácida, minería metálica, dragado, cenizas de centrales eléctricas y procesamiento de áridos.",
+    "resourcesTitle": "Curvas H-Q, Guías de Selección y Fichas | 100Pumps",
+    "resourcesDesc": "Consulte curvas de rendimiento H-Q, matrices de selección A05 vs. R55 vs. cerámica SiC, listas de instalación y referencias cruzadas de repuestos OEM.",
+    "aboutTitle": "Sobre 100Pumps | Bombas de Lodos y Cerámica SiC",
+    "aboutDesc": "Conozca cómo 100Pumps fabrica bombas de hierro alto cromo y cerámica de carburo de silicio con espectrometría y pruebas hidráulicas bajo norma ISO 9906.",
+    "factoryTitle": "Fundición, Mecanizado CNC y Laboratorio SiC | 100Pumps",
+    "factoryDesc": "Flujo de fabricación de bombas de lodos: fundición por inducción, CNC de 5 ejes, revestimiento cerámico SiC, ensayos de dureza y banco hidráulico.",
+    "contactTitle": "Solicite Cotización de Bombas de Lodos (24 h) | 100Pumps",
+    "contactDesc": "Envíe caudal, altura, pH, densidad del lodo o código OEM a sales@100pumps.com o WhatsApp +1 (786) 408-2951 y reciba propuesta técnica en 24 horas.",
+    "privacyTitle": "Política de Privacidad | 100Pumps",
+    "privacyDesc": "Cómo 100Pumps recopila, protege y utiliza los datos de contacto y especificaciones técnicas enviadas en 100pumps.com.",
+    "termsTitle": "Términos de Servicio | 100Pumps",
+    "termsDesc": "Condiciones comerciales, alcance técnico y términos de garantía aplicables a cotizaciones y suministros industriales de 100Pumps."
+  },
+  "hero": {
+    "eyebrow": "Ingeniería Directa en Bombeo Industrial",
+    "titleLead": "Bombas de",
+    "titleAccent": "Lodos y Cerámica SiC",
+    "titleEnd": "para Servicio Pesado",
+    "subtitle": "Bombas de lodos AH/HH/GH intercambiables con Warman y nuestra nueva serie SC revestida en carburo de silicio (SiC), diseñada para extracción directa de litio (DLE) e hidrometalurgia ácida.",
+    "ctaPrimary": "Solicitar Cotización Técnica",
+    "ctaSecondary": "Explorar Catálogo de Bombas",
+    "heroImageAlt": "Bomba centrífuga horizontal de lodos de servicio pesado con carcasa partida reforzada",
+    "stats": [
+      { "value": "pH 0,5–14", "label": "Rango Cerámica SiC" },
+      { "value": "HRC 58–63", "label": "Alto Cromo A05" },
+      { "value": "100 %", "label": "Ajuste Dimensional" },
+      { "value": "24 h", "label": "Respuesta Técnica" }
+    ]
+  },
+  "blueOceanBanner": {
+    "badge": "Nueva Línea Especializada",
+    "title": "Bombas de Lodos con Revestimiento Cerámico SiC para Litio e Hidrometalurgia",
+    "subtitle": "Partes húmedas en carburo de silicio sinterizado y ligado por reacción que superan al acero dúplex y al caucho en salmueras de litio (250.000 ppm TDS), circuitos DLE y lixiviación ácida HPAL/SX-EW.",
+    "cta": "Ver Serie Cerámica SC",
+    "highlights": [
+      "Resistencia a la abrasión Mohs 9,2 en carburo de silicio",
+      "Inmunidad química completa en rango pH 0,5–14",
+      "Opción de paso húmedo 100 % libre de contacto metálico",
+      "Sello mecánico doble de cartucho SiC/SiC con elastómeros FFKM"
+    ]
+  },
+  "sections": {
+    "productsEyebrow": "Portafolio de Productos",
+    "productsTitle": "Bombas Cerámicas SiC y",
+    "productsTitleAccent": "de Lodos Pesados",
+    "productsDesc": "Diseñadas para operación continua 24/7 en concentradoras mineras, salares de litio, dragado y transporte de relaves. Cada unidad pasa verificación dimensional e hidráulica.",
+    "viewAllModels": "Ver los 12 Modelos Principales",
+    "solutionsEyebrow": "Soluciones de Proceso",
+    "solutionsTitle": "Ingeniería para",
+    "solutionsTitleAccent": "Abrasión y Corrosión Severa",
+    "solutionsDesc": "Seleccione la metalurgia o el revestimiento cerámico SiC según dureza de partícula, gravedad específica del lodo, concentración de cloruros y temperatura.",
+    "pdpEyebrow": "Perfil Destacado — 6/4E-SC",
+    "pdpTitleAccent": "6/4E-SC",
+    "pdpTitleRest": "Bomba Cerámica SiC para Salmuera de Litio",
+    "pdpDesc": "Desarrollada para alimentación de salmuera en extracción directa de litio (DLE), circuitos ácidos de espodumeno y lodos salinos donde el alto cromo sufre picadura rápida por cloruros.",
+    "pdpCurveTitle": "Curva Hidráulica H-Q",
+    "pdpSpecTitle": "Parámetros Clave de Ingeniería",
+    "pdpInspectCta": "Abrir Ficha Técnica Completa",
+    "trustEyebrow": "Control Metalúrgico y de Calidad",
+    "trustTitle": "Confiabilidad",
+    "trustTitleAccent": "Verificada en Planta",
+    "trustDesc": "Cada fundición y cada revestimiento cerámico sinterizado se inspecciona antes del montaje mediante control metalúrgico, dimensional y banco de pruebas hidráulicas.",
+    "partsEyebrow": "Repuestos Intercambiables",
+    "partsTitle": "Repuestos de Alto Cromo y",
+    "partsTitleAccent": "Cerámica SiC",
+    "partsDesc": "Impulsores, revestimientos de voluta, platos de succión, ejes de aleación y sellos mecánicos de cartucho mapeados con códigos OEM.",
+    "viewAllParts": "Explorar Catálogo de Repuestos",
+    "faqTitle": "¿Cómo elegir la bomba de lodos adecuada?",
+    "faqSubtitle": "Guía práctica para decidir entre hierro alto cromo A05, caucho natural R55 y cerámica de carburo de silicio SiC."
+  },
+  "trustMetrics": [
+    { "value": "A05 / SiC", "label": "Control Propio de Materiales" },
+    { "value": "ISO 9906", "label": "Protocolo de Prueba Hidráulica" },
+    { "value": "27 % Cr", "label": "Aleación con Espectrometría" },
+    { "value": "Mohs 9,2", "label": "Dureza Cerámica SiC" },
+    { "value": "100 %", "label": "Inspección Dimensional" },
+    { "value": "24 Horas", "label": "Entrega de Propuesta" }
+  ],
+  "faqItems": [
+    {
+      "q": "¿Cuándo conviene elegir una bomba cerámica SiC en lugar de hierro alto cromo A05?",
+      "a": "Seleccione la serie SC con carburo de silicio siempre que el lodo combine sólidos abrasivos con pH ácido (<4,5), alta salinidad por cloruros (salmueras de litio hasta 250.000 ppm TDS) o ácidos oxidantes. El alto cromo A05 ofrece excelente desempeño en pulpas neutras o alcalinas (pH 5–12), mientras que la cerámica SiC evita la corrosión galvánica con dureza Mohs 9,2."
+    },
+    {
+      "q": "¿Son intercambiables los repuestos 100Pumps AH, HH, GH y SP con equipos Warman?",
+      "a": "Sí. Impulsores, volutas, bujes de garganta, revestimientos de placa y camisas de eje se mecanizan en CNC bajo tolerancias dimensionales OEM y se verifican antes del despacho."
+    },
+    {
+      "q": "¿Qué datos de operación necesita enviar para cotizar y dimensionar su bomba?",
+      "a": "Indique caudal (m³/h), altura dinámica total (m), gravedad específica (SG), porcentaje de sólidos en peso, tamaño máximo de partícula (mm), pH, química de cloruros o ácidos y temperatura (°C). Recibirá la curva H-Q y la propuesta en 24 horas."
+    },
+    {
+      "q": "¿Qué sellos mecánicos se recomiendan para salmuera de litio y lixiviación ácida?",
+      "a": "Suministramos sellos mecánicos dobles de cartucho SiC/SiC con plan de lavado API 52/53A y elastómeros FFKM o FKM para contención sin fugas, además de sellos centrífugos (expeller) y empaquetadura para relaves mineros."
+    }
+  ],
+  "cta": {
+    "headline": "Envíe sus datos de proceso o código OEM.",
+    "subheadline": "Reciba una propuesta técnica completa en 24 horas.",
+    "desc": "Comparta caudal, altura, química del fluido o código de repuesto Warman. Nuestro equipo de ingeniería le responde con selección hidráulica, materiales, precio y plazo de entrega.",
+    "btnRfq": "Enviar Solicitud de Cotización",
+    "btnEmail": "Correo a sales@100pumps.com",
+    "btnWhatsapp": "WhatsApp +1 (786) 408-2951",
+    "badges": [
+      "Respuesta Técnica en 24 h",
+      "Curva Hidráulica Incluida",
+      "Embalaje de Exportación",
+      "Revisión Confidencial"
+    ]
+  },
+  "labels": {
+    "flow": "Caudal Máx.",
+    "head": "Altura Máx.",
+    "inlet": "Succión",
+    "outlet": "Descarga",
+    "speed": "Vel. Máx.",
+    "materials": "Materiales Húmedos",
+    "phRange": "Rango de pH",
+    "maxTemp": "Temp. Máx.",
+    "recommended": "Recomendado",
+    "fits": "Modelos Compatibles",
+    "challenges": "Desafíos del Proceso",
+    "benefits": "Ventajas de Ingeniería",
+    "specsTitle": "Especificaciones Técnicas",
+    "applicationsTitle": "Aplicaciones Típicas",
+    "selectionGuide": "Notas de Material y Selección",
+    "inStock": "Fabricación y Stock Clave",
+    "blueOceanTag": "Serie Cerámica SC Especial",
+    "modelsCount": "modelos",
+    "allSeries": "Todas las Series",
+    "requestModelQuote": "Solicitar Cotización y Curva para",
+    "getPriceLeadTime": "Consultar Precio y Plazo",
+    "backToCatalog": "Volver al Catálogo de Bombas"
+  },
+  "materialMatrix": {
+    "title": "¿Qué material de revestimiento resiste mejor su lodo?",
+    "subtitle": "Comparativa técnica de los principales materiales húmedos para bombas de lodos.",
+    "cols": ["Material", "Dureza", "Ventana pH", "Cloruros / Ácidos", "Servicio Recomendado"],
+    "rows": [
+      ["Cerámica SiC (Serie SC)", "Mohs 9,2", "pH 0,5–14", "Inmune (hasta 250k ppm TDS)", "Salmuera de litio (DLE), lixiviación ácida HPAL/SX-EW, sílice fina"],
+      ["Alto Cromo A05 (27 % Cr)", "HRC 58–63", "pH 5–12", "Moderada (evitar pH bajo + Cl⁻)", "Molienda de oro/cobre, hierro, alimentación de ciclones, grava gruesa"],
+      ["Caucho Natural R55", "55 ± 5 Shore A", "pH 3–11", "Buena resistencia química (<75 °C)", "Pulpas finas abrasivas, flotación, carbón fino, yeso FGD"],
+      ["Dúplex 2507 / CD4MCu", "260–310 HB", "pH 1–13", "Alta resistencia a picadura (PREN >40)", "Lodos químicos corrosivos, ácido fosfórico, salmuera caliente"]
+    ]
+  },
+  "contact": {
+    "eyebrow": "Mesa Técnica Directa",
+    "title": "Solicite una",
+    "titleAccent": "Cotización Técnica",
+    "subtitle": "Envíe los parámetros de su lodo o su código de repuesto OEM. Respondemos en menos de 24 horas con dimensionamiento hidráulico, materiales y precios EXW/FOB/CIF.",
+    "formTitle": "Formulario de Solicitud Técnica (RFQ)",
+    "name": "Nombre Completo *",
+    "namePh": "Carlos Mendoza",
+    "nameErr": "Por favor ingrese su nombre completo.",
+    "company": "Empresa / Planta *",
+    "companyPh": "Minera Salar Norte S.A.",
+    "companyErr": "Por favor ingrese el nombre de su empresa o proyecto.",
+    "email": "Correo Corporativo *",
+    "emailPh": "ingenieria@su-empresa.com",
+    "emailErr": "Ingrese una dirección de correo corporativo válida.",
+    "phone": "Teléfono / WhatsApp",
+    "phonePh": "+1 (786) 408-2951",
+    "country": "País del Proyecto",
+    "countryPh": "Chile / Argentina / Perú / México / España",
+    "model": "Modelo de Bomba o Código OEM",
+    "modelPh": "ej. 6/4E-SC Cerámica, 8/6E-AH, F6147A05",
+    "reqs": "Requisitos del Lodo y Operación *",
+    "reqsPh": "Caudal (m³/h), altura (m), densidad SG, % sólidos, pH, química de cloruros/ácidos, temperatura (°C), cantidad...",
+    "reqsErr": "Por favor describa sus datos de caudal, altura o código de repuesto.",
+    "submit": "Enviar Consulta Técnica",
+    "sending": "Preparando consulta...",
+    "sentTitle": "Consulta Técnica Preparada",
+    "sentDesc": "Muchas gracias. Para acelerar su cotización ahora mismo, haga clic abajo para enviar su especificación por correo o WhatsApp a nuestro equipo.",
+    "openMail": "Enviar por Correo (sales@100pumps.com)",
+    "openWa": "Enviar por WhatsApp (+1 (786) 408-2951)",
+    "directTitle": "Canales Directos de Ingeniería",
+    "emailLabel": "Correo Técnico Comercial",
+    "whatsappLabel": "Atención Directa por WhatsApp",
+    "whatsappStatus": "Respuesta ágil · Soporte de ingeniería",
+    "workflowTitle": "¿Qué ocurre después de su envío?",
+    "workflowSteps": [
+      "Un ingeniero de aplicaciones analiza caudal, altura y química del fluido",
+      "Selección de curva H-Q y compatibilidad de materiales húmedos",
+      "Cotización formal con planos, plazo de entrega e Incoterms en 24 h",
+      "Plan de inspección (certificado de material y prueba ISO 9906) al confirmar"
+    ]
+  },
+  "popover": {
+    "buttonLabel": "Consulta Rápida",
+    "title": "Consulta Rápida de Bombas",
+    "subtitle": "Contacto directo con ingeniería de ventas de 100Pumps",
+    "emailCta": "Correo: sales@100pumps.com",
+    "waCta": "WhatsApp: +1 (786) 408-2951",
+    "divider": "O deje sus datos básicos",
+    "emailPlaceholder": "Correo corporativo *",
+    "modelPlaceholder": "Modelo / Código OEM (ej. 6/4E-SC)",
+    "notePlaceholder": "Caudal (m³/h), altura (m), pH o fluido *",
+    "submit": "Preparar Consulta Rápida",
+    "sentNote": "Listo — haga clic arriba en Correo o WhatsApp para enviarla al instante.",
+    "close": "Cerrar consulta rápida"
+  },
+  "footer": {
+    "desc": "Ingeniería y suministro directo de bombas de lodos compatibles con Warman, repuestos de hierro alto cromo y bombas cerámicas SiC para salmuera de litio e hidrometalurgia.",
+    "colProducts": "Series de Bombas",
+    "colParts": "Repuestos",
+    "colSolutions": "Aplicaciones",
+    "colContact": "Contacto Directo",
+    "copyright": "100Pumps Industrial. Todos los derechos reservados.",
+    "allModels": "Todos los Modelos →",
+    "allParts": "Catálogo de Repuestos →",
+    "allSolutions": "Todas las Soluciones →",
+    "location": "Exportación Global y Logística de Proyectos"
+  },
+  "about": {
+    "eyebrow": "Ingeniería y Metalurgia",
+    "title": "Sobre",
+    "titleAccent": "100Pumps",
+    "intro": "100Pumps suministra bombas centrífugas de lodos de servicio pesado, bombas cerámicas SiC para hidrometalurgia y repuestos mecanizados con precisión para servicio abrasivo y corrosivo.",
+    "storyTitle": "Diseñadas para Continuidad Operativa",
+    "storyParagraphs": [
+      "Las concentradoras mineras, plantas de salmuera de litio y flotas de dragado comparten un desafío crítico: el desgaste prematuro de las partes húmedas ante abrasión y ataque químico simultáneos.",
+      "Nuestro proceso comienza en el control metalúrgico y cerámico. Las piezas en hierro alto cromo A05 se verifican por espectrometría (26–28 % Cr) y tratamiento térmico a HRC 58–63. Para lixiviación ácida y salmueras con altos cloruros, nuestra serie SC de carburo de silicio entrega dureza Mohs 9,2 e inmunidad química de pH 0,5 a 14.",
+      "Cada bomba completa y cada repuesto pasa verificación dimensional frente a tolerancias OEM y ensayos hidráulicos en banco cerrado."
+    ],
+    "storyPunch": "Partes húmedas precisas. Metalurgia verificada. Mayor disponibilidad.",
+    "qaTitle": "Estándares de Control de Calidad",
+    "qaItems": [
+      { "title": "Sistema de Calidad ISO 9001", "desc": "Trazabilidad completa de colada desde fundición hasta embalaje." },
+      { "title": "Ensayo Hidráulico ISO 9906", "desc": "Verificación de caudal, altura, potencia y eficiencia antes del embarque." },
+      { "title": "Espectrometría y Dureza", "desc": "Análisis de Cr/Mo/Ni y control Rockwell/Brinell por lote." },
+      { "title": "Integridad de Revestimiento SiC", "desc": "Control ultrasónico e hidrostático en carcasas cerámicas blindadas." }
+    ],
+    "ctaTitle": "Conozca Nuestro Proceso de Fabricación",
+    "ctaDesc": "Revise las etapas de fundición, mecanizado CNC, revestimiento cerámico SiC y banco de pruebas hidráulicas.",
+    "ctaBtn": "Ver Fabricación →"
+  },
+  "factory": {
+    "eyebrow": "Producción y Verificación",
+    "title": "Fabricación",
+    "titleAccent": "y Banco de Pruebas",
+    "intro": "Trazabilidad en cada etapa: desde hornos de inducción y unión de cerámica SiC hasta mecanizado CNC de 5 ejes y pruebas hidráulicas.",
+    "imageAlt": "Centro de mecanizado CNC y montaje de bombas centrífugas de lodos industriales",
+    "stages": [
+      {
+        "title": "Fundición por Inducción y Aleaciones",
+        "desc": "Colado de hierro alto cromo A05 (27 % Cr), aleación A49, carcasas de hierro dúctil y acero inoxidable dúplex con verificación espectrométrica por colada.",
+        "specs": ["Espectrometría 26–28 % Cr", "Tratamiento térmico controlado", "Trazabilidad completa por colada"]
+      },
+      {
+        "title": "Integración de Cerámica SiC",
+        "desc": "Revestimientos de carburo de silicio ligado por reacción (SiSiC) y sinterizado integrados en carcasas partidas de hierro dúctil para salmuera de litio y ácidos.",
+        "specs": ["Dureza cerámica Mohs 9,2", "Inmunidad química pH 0,5–14", "Choque térmico ΔT 120 °C"]
+      },
+      {
+        "title": "Mecanizado CNC y Control Dimensional",
+        "desc": "Torneado y fresado multieje de impulsores, camisas de eje, alojamientos de rodamientos y bridas para intercambiabilidad OEM exacta.",
+        "specs": ["Tolerancias ISO 2768-mK", "Balanceo dinámico de impulsor", "Excentricidad de eje < 0,02 mm/m"]
+      },
+      {
+        "title": "Metalurgia y Ensayos No Destructivos",
+        "desc": "Verificación por lote con durómetros Rockwell/Brinell, medición ultrasónica de espesor, líquidos penetrantes y prueba hidrostática.",
+        "specs": ["Dureza A05 HRC 58–63", "Prueba hidrostática a 1,5×", "Dossier digital de inspección"]
+      },
+      {
+        "title": "Banco de Pruebas Hidráulicas",
+        "desc": "Ensayo en circuito cerrado registrando curva H-Q, potencia al eje, eficiencia y vibración según procedimientos ISO 9906.",
+        "specs": ["Curva H-Q certificada", "Control de vibración y rodamientos", "Inspección remota por video"]
+      },
+      {
+        "title": "Embalaje de Exportación y Despacho",
+        "desc": "Protección anticorrosiva VCI, tapas protectoras de bridas y cajas ISPM-15 de madera o patines metálicos para envío marítimo o aéreo.",
+        "specs": ["Embalaje certificado ISPM-15", "Certificados de material incluidos", "Envío aéreo para urgencias"]
+      }
+    ],
+    "auditTitle": "¿Desea certificados de ensayo o prueba presenciada por video?",
+    "auditDesc": "Facilitamos inspecciones previas al embarque por terceros y transmisión en vivo de pruebas hidráulicas y dimensionales.",
+    "auditBtn": "Solicitar Revisión Técnica"
+  },
+  "resources": {
+    "eyebrow": "Documentación de Ingeniería",
+    "title": "Recursos",
+    "titleAccent": "Técnicos",
+    "intro": "Guías prácticas para selección de bombas, compatibilidad de materiales en salmueras de litio y minería, dimensionamiento H-Q y mantenimiento.",
+    "requestPacket": "Solicitar Ficha",
+    "groups": [
+      {
+        "category": "Fichas por Serie de Bomba",
+        "items": [
+          { "name": "Guía de Bombas Cerámicas SC", "desc": "Especificaciones SiC para extracción de litio (DLE) y lixiviación ácida", "meta": "Ficha · Serie SC" },
+          { "name": "Catálogo de Lodos Serie AH", "desc": "Dimensiones, envolventes H-Q y despiece completo de serie AH", "meta": "Catálogo · Serie AH" },
+          { "name": "Especificaciones Alta Presión HH", "desc": "Datos técnicos para impulsión de relaves a larga distancia", "meta": "Ficha · Serie HH" },
+          { "name": "Resumen Serie GH y Sumergible SP", "desc": "Paso de sólidos gruesos para dragado y bombas verticales", "meta": "Catálogo · GH y SP" }
+        ]
+      },
+      {
+        "category": "Selección y Referencias Cruzadas",
+        "items": [
+          { "name": "Matriz A05 vs. R55 vs. Cerámica SiC", "desc": "Límites de pH, cloruros TDS, granulometría y temperatura", "meta": "Guía de Materiales" },
+          { "name": "Referencia Cruzada de Códigos OEM", "desc": "Equivalencias de impulsores, volutas, platos y sellos", "meta": "Tabla de Referencia" },
+          { "name": "Cálculo de Densidad y Pérdidas en Lodos", "desc": "Metodología paso a paso para altura dinámica total y potencia", "meta": "Guía de Cálculo" },
+          { "name": "Selección de Sellos de Cartucho", "desc": "Sistemas API Plan 52/53A para salmueras y ácidos corrosivos", "meta": "Guía de Sellado" }
+        ]
+      }
+    ],
+    "ctaTitle": "¿Necesita planos STEP o certificados EN 10204 3.1?",
+    "ctaDesc": "Solicite planos dimensionales 2D/3D, curvas H-Q ajustadas a sus RPM y certificados de materiales directamente a nuestro equipo técnico.",
+    "ctaBtn": "Solicitar Paquete Técnico"
+  },
+  "industriesPage": {
+    "eyebrow": "Ingeniería Sectorial",
+    "title": "Industrias",
+    "titleAccent": "que Atendemos",
+    "intro": "Desde el Triángulo del Litio y plantas hidrometalúrgicas hasta gran minería metálica y dragado portuario, adaptamos cada bomba a su perfil de desgaste.",
+    "ctaTitle": "¿No está seguro qué revestimiento conviene a su pulpa?",
+    "ctaDesc": "Comparta pH, porcentaje de sólidos y altura requerida para recibir una recomendación hidráulica y metalúrgica sin costo.",
+    "ctaBtn": "Solicitar Revisión de Aplicación"
+  },
+  "legal": {
+    "updated": "Última actualización: diciembre de 2026",
+    "privacyIntro": "Al enviar una solicitud de cotización (RFQ) en 100pumps.com, recopilamos únicamente los datos de contacto e ingeniería que usted nos proporciona (nombre, empresa, correo corporativo, teléfono/WhatsApp, país del proyecto y especificaciones técnicas).",
+    "privacyUse": "Su información se emplea exclusivamente para elaborar propuestas técnicas, dar soporte de ingeniería y gestionar pedidos. Nunca vendemos ni alquilamos sus datos a terceros.",
+    "privacyContact": "Para consultar, actualizar o eliminar sus datos, escriba a sales@100pumps.com o al WhatsApp +1 (786) 408-2951.",
+    "termsIntro": "Las especificaciones, curvas hidráulicas y tablas de materiales publicadas en 100pumps.com tienen carácter informativo de referencia. Los límites finales y planos definitivos se confirman en su cotización formal.",
+    "termsIp": "Warman es una marca registrada de Weir Minerals. Las referencias de compatibilidad en 100pumps.com indican únicamente intercambiabilidad dimensional y no implican afiliación OEM.",
+    "termsContact": "Para consultas comerciales o de garantía, contáctenos en sales@100pumps.com o vía WhatsApp al +1 (786) 408-2951."
+  }
+}

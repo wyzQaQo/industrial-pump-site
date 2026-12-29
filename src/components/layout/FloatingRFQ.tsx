@@ -1,192 +1,170 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import { X, MessageCircle } from "lucide-react";
-import Link from "next/link";
+import { useState, type FormEvent } from "react";
+import { Mail, MessageCircle, Send, X } from "lucide-react";
+import { getDictionary, type Locale } from "@/lib/i18n";
+import { CONTACT_EMAIL, WHATSAPP_DISPLAY, getWhatsappUrl } from "@/lib/seo";
 
-export function FloatingRFQ() {
-  const [modalOpen, setModalOpen] = useState(false);
+interface FloatingRFQProps {
+  locale: Locale;
+}
 
-  useEffect(() => {
-    const handleEsc = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setModalOpen(false);
-    };
-    document.addEventListener("keydown", handleEsc);
-    return () => document.removeEventListener("keydown", handleEsc);
-  }, []);
+/**
+ * Native Popover API (`popover="auto"`) quick-inquiry launcher with zero extra modal library overhead,
+ * direct sales@100pumps.com email link, WhatsApp +1 (786) 408-2951 link, and deferred :user-invalid validation.
+ */
+export function FloatingRFQ({ locale }: FloatingRFQProps) {
+  const dict = getDictionary(locale);
+  const [email, setEmail] = useState("");
+  const [model, setModel] = useState("");
+  const [note, setNote] = useState("");
+  const [prepared, setPrepared] = useState(false);
 
-  useEffect(() => {
-    if (modalOpen) document.body.style.overflow = "hidden";
-    else document.body.style.overflow = "";
-  }, [modalOpen]);
+  const composedText = prepared
+    ? `${dict.brand.whatsappPrefill}\nEmail: ${email}\nModel/Part: ${model || "-"}\nSpecs: ${note}`
+    : dict.brand.whatsappPrefill;
+
+  const waHref = getWhatsappUrl(composedText);
+  const mailHref = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
+    `100Pumps Quick RFQ${model ? ` — ${model}` : ""}`
+  )}&body=${encodeURIComponent(composedText)}`;
+
+  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    setPrepared(true);
+  };
 
   return (
     <>
-      {/* Fixed buttons */}
-      <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
-        {/* WhatsApp */}
-        <Link
-          href="https://wa.me/8613800138000"
+      {/* Fixed bottom-right trigger cluster */}
+      <div className="fixed bottom-5 right-5 z-50 flex items-center gap-2.5">
+        <a
+          href={getWhatsappUrl(dict.brand.whatsappPrefill)}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-[56px] h-[56px] rounded-full bg-[#25D366] hover:bg-[#20BD5A] flex items-center justify-center shadow-lg shadow-black/30 hover:shadow-xl shadow-[#25D366]/20 hover:scale-110 transition-all duration-200 group"
-          aria-label="Contact via WhatsApp"
+          className="w-12 h-12 rounded-full bg-[#25D366] hover:bg-[#1fb85a] text-white flex items-center justify-center shadow-lg shadow-black/40 transition-transform duration-200 hover:scale-105"
+          aria-label={`WhatsApp ${WHATSAPP_DISPLAY}`}
         >
-          <svg viewBox="0 0 24 24" fill="white" width="26" height="26">
-            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
-            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.552 4.118 1.515 5.853L.057 23.386a.5.5 0 00.606.61l5.675-1.484A11.954 11.954 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.013-1.375l-.36-.213-3.715.972.989-3.617-.234-.371A9.818 9.818 0 1112 21.818z" />
-          </svg>
-        </Link>
+          <MessageCircle className="w-5 h-5" aria-hidden="true" />
+        </a>
 
-        {/* RFQ Button */}
         <button
-          onClick={() => setModalOpen(true)}
-          className="w-auto min-w-[56px] h-[56px] px-5 rounded-full bg-brand-orange hover:bg-brand-orange-hover text-white font-semibold text-sm shadow-lg shadow-black/30 hover:shadow-xl shadow-[rgba(232,92,26,0.25)] hover:scale-105 transition-all duration-200 flex items-center gap-2"
+          type="button"
+          popoverTarget="quick-rfq-popover"
+          popoverTargetAction="toggle"
+          className="h-12 px-4 rounded-full bg-brand-orange hover:bg-brand-orange-hover text-white font-semibold text-xs sm:text-sm shadow-lg shadow-black/40 hover:scale-105 transition-transform duration-200 inline-flex items-center gap-2 cursor-pointer"
         >
-          <MessageCircle size={20} strokeWidth={2.5} />
-          <span className="hidden sm:inline">Request Quote</span>
+          <Send className="w-4 h-4" aria-hidden="true" />
+          <span>{dict.popover.buttonLabel}</span>
         </button>
       </div>
 
-      {/* RFQ Modal */}
-      {modalOpen && (
-        <div
-          className="fixed inset-0 z-[100] flex items-center justify-center p-4"
-          onClick={(e) => e.target === e.currentTarget && setModalOpen(false)}
-        >
-          {/* Backdrop */}
-          <div className="absolute inset-0 bg-black/70 backdrop-blur-sm" />
+      {/* Native Popover API quick-inquiry card */}
+      <div id="quick-rfq-popover" popover="auto" className="rfq-popover p-0 overflow-hidden">
+        <div className="flex items-start justify-between gap-3 px-5 py-4 border-b border-border-subtle bg-bg-surface">
+          <div>
+            <h2 className="text-sm font-bold text-text-primary">{dict.popover.title}</h2>
+            <p className="text-[11px] text-text-muted mt-0.5">{dict.popover.subtitle}</p>
+          </div>
+          <button
+            type="button"
+            popoverTarget="quick-rfq-popover"
+            popoverTargetAction="hide"
+            aria-label={dict.popover.close}
+            className="p-1 rounded-md text-text-muted hover:text-text-primary hover:bg-bg-elevated transition-colors cursor-pointer"
+          >
+            <X className="w-4 h-4" aria-hidden="true" />
+          </button>
+        </div>
 
-          {/* Modal content */}
-          <div className="relative w-full max-w-lg bg-bg-card border border-border-default rounded-xl shadow-2xl overflow-hidden animate-in fade-in zoom-in-95 duration-200">
-            {/* Header */}
-            <div className="flex items-start justify-between p-6 border-b border-border-subtle">
-              <div>
-                <h2 className="text-lg font-bold text-text-primary">
-                  Request for Quote
-                </h2>
-                <p className="text-xs text-text-muted mt-0.5">
-                  Response within 24 hours · Free technical consultation
-                </p>
-              </div>
-              <button
-                onClick={() => setModalOpen(false)}
-                className="p-1.5 rounded-md text-text-muted hover:text-text-primary hover:bg-bg-elevated/50 transition-colors"
-                aria-label="Close"
-              >
-                <X size={18} />
-              </button>
+        <div className="p-5 space-y-4">
+          {/* Direct email & WhatsApp links */}
+          <div className="grid grid-cols-1 gap-2">
+            <a
+              href={mailHref}
+              className="flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-lg bg-brand-orange/15 border border-brand-orange/35 text-xs font-semibold text-brand-orange hover:bg-brand-orange hover:text-white transition-colors"
+            >
+              <Mail className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span>{dict.popover.emailCta}</span>
+            </a>
+
+            <a
+              href={waHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 px-3.5 py-2.5 rounded-lg bg-emerald-500/15 border border-emerald-500/35 text-xs font-semibold text-emerald-400 hover:bg-emerald-600 hover:text-white transition-colors"
+            >
+              <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span>{dict.popover.waCta}</span>
+            </a>
+          </div>
+
+          <div className="flex items-center gap-2 text-[10px] font-mono uppercase tracking-wider text-text-muted">
+            <span className="h-px flex-1 bg-border-subtle" />
+            <span>{dict.popover.divider}</span>
+            <span className="h-px flex-1 bg-border-subtle" />
+          </div>
+
+          <form onSubmit={handleSubmit} className="space-y-3">
+            <div className="field-group">
+              <input
+                type="email"
+                required
+                value={email}
+                onChange={(e) => {
+                  setEmail(e.target.value);
+                  setPrepared(false);
+                }}
+                placeholder={dict.popover.emailPlaceholder}
+                aria-label={dict.popover.emailPlaceholder}
+                className="w-full px-3 py-2 bg-bg-deep border border-border-subtle rounded-md text-xs text-text-primary placeholder:text-text-muted focus:border-brand-orange outline-none transition-colors"
+              />
             </div>
 
-            {/* Form */}
-            <form
-              onSubmit={async (e) => {
-                e.preventDefault();
-                const btn = e.currentTarget.querySelector(
-                  'button[type="submit"]'
-                ) as HTMLButtonElement;
-                btn.textContent = "Sending...";
-                btn.disabled = true;
-                await new Promise((r) => setTimeout(r, 1400));
-                btn.innerHTML =
-                  '<svg class="inline mr-1" width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg> Sent! We\'ll reply in 24hrs';
-                btn.className =
-                  "w-full bg-green-500 text-white py-3 rounded-lg font-semibold text-sm cursor-not-allowed";
-                await new Promise((r) => setTimeout(r, 2500));
-                setModalOpen(false);
-              }}
-              className="p-6 space-y-4"
+            <div>
+              <input
+                type="text"
+                value={model}
+                onChange={(e) => {
+                  setModel(e.target.value);
+                  setPrepared(false);
+                }}
+                placeholder={dict.popover.modelPlaceholder}
+                aria-label={dict.popover.modelPlaceholder}
+                className="w-full px-3 py-2 bg-bg-deep border border-border-subtle rounded-md text-xs text-text-primary placeholder:text-text-muted focus:border-brand-orange outline-none transition-colors"
+              />
+            </div>
+
+            <div className="field-group">
+              <textarea
+                required
+                rows={3}
+                value={note}
+                onChange={(e) => {
+                  setNote(e.target.value);
+                  setPrepared(false);
+                }}
+                placeholder={dict.popover.notePlaceholder}
+                aria-label={dict.popover.notePlaceholder}
+                className="w-full px-3 py-2 bg-bg-deep border border-border-subtle rounded-md text-xs text-text-primary placeholder:text-text-muted focus:border-brand-orange outline-none transition-colors"
+              />
+            </div>
+
+            <button
+              type="submit"
+              className="w-full py-2.5 rounded-md bg-brand-orange hover:bg-brand-orange-hover text-white font-semibold text-xs transition-colors cursor-pointer"
             >
-              <div className="grid grid-cols-2 gap-4">
-                <div>
-                  <label className="block text-[11px] font-medium text-text-secondary mb-1.5 uppercase tracking-wider">
-                    Full Name *
-                  </label>
-                  <input
-                    type="text"
-                    required
-                    placeholder="John Smith"
-                    className="w-full px-3 py-2.5 bg-bg-deep border border-border-subtle rounded-md text-sm text-text-primary placeholder:text-text-muted focus:border-brand-orange focus:ring-1 focus:ring-brand-orange/30 outline-none transition-colors"
-                  />
-                </div>
-                <div>
-                  <label className="block text-[11px] font-medium text-text-secondary mb-1.5 uppercase tracking-wider">
-                    Company *
-                  </label>
-                  <input
-                    type="text"
-                    required
-                    placeholder="Mining Corp Ltd."
-                    className="w-full px-3 py-2.5 bg-bg-deep border border-border-subtle rounded-md text-sm text-text-primary placeholder:text-text-muted focus:border-brand-orange focus:ring-1 focus:ring-brand-orange/30 outline-none transition-colors"
-                  />
-                </div>
-              </div>
+              {dict.popover.submit}
+            </button>
 
-              <div className="grid grid-cols-2 gap-4">
-                <div>
-                  <label className="block text-[11px] font-medium text-text-secondary mb-1.5 uppercase tracking-wider">
-                    Email *
-                  </label>
-                  <input
-                    type="email"
-                    required
-                    placeholder="john@company.com"
-                    className="w-full px-3 py-2.5 bg-bg-deep border border-border-subtle rounded-md text-sm text-text-primary placeholder:text-text-muted focus:border-brand-orange focus:ring-1 focus:ring-brand-orange/30 outline-none transition-colors"
-                  />
-                </div>
-                <div>
-                  <label className="block text-[11px] font-medium text-text-secondary mb-1.5 uppercase tracking-wider">
-                    Country
-                  </label>
-                  <input
-                    type="text"
-                    placeholder="Australia"
-                    className="w-full px-3 py-2.5 bg-bg-deep border border-border-subtle rounded-md text-sm text-text-primary placeholder:text-text-muted focus:border-brand-orange focus:ring-1 focus:ring-brand-orange/30 outline-none transition-colors"
-                  />
-                </div>
-              </div>
-
-              <div>
-                <label className="block text-[11px] font-medium text-text-secondary mb-1.5 uppercase tracking-wider">
-                  Model / Part Code
-                </label>
-                <input
-                  type="text"
-                  placeholder="e.g. 8/6E-AH, F6147A05, Warman 10/8ST-AH equivalent"
-                  className="w-full px-3 py-2.5 bg-bg-deep border border-border-subtle rounded-md text-sm text-text-primary placeholder:text-text-muted focus:border-brand-orange focus:ring-1 focus:ring-brand-orange/30 outline-none transition-colors"
-                />
-              </div>
-
-              <div>
-                <label className="block text-[11px] font-medium text-text-secondary mb-1.5 uppercase tracking-wider">
-                  Technical Requirements *
-                </label>
-                <textarea
-                  rows={4}
-                  required
-                  placeholder="Include: flow rate (m³/h), head (m), slurry SG, particle size, operating conditions, material preference..."
-                  className="w-full px-3 py-2.5 bg-bg-deep border border-border-subtle rounded-md text-sm text-text-primary placeholder:text-text-muted focus:border-brand-orange focus:ring-1 focus:ring-brand-orange/30 outline-none transition-colors resize-none"
-                />
-              </div>
-
-              <button
-                type="submit"
-                className="w-full bg-brand-orange hover:bg-brand-orange-hover text-white py-3 rounded-lg font-semibold text-sm transition-all duration-200 shadow-[0_0_16px_rgba(232,92,26,0.25)] hover:shadow-[0_0_24px_rgba(232,92,26,0.35)] flex items-center justify-center gap-2"
-              >
-                <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2.5">
-                  <path d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
-                </svg>
-                Submit Technical Inquiry
-              </button>
-
-              <p className="text-[10px] text-text-muted text-center">
-                We reply with full technical proposal + pricing within 24 hours.
-                All inquiries handled confidentially.
+            {prepared && (
+              <p className="text-[11px] text-emerald-400 leading-relaxed text-center">
+                {dict.popover.sentNote}
               </p>
-            </form>
-          </div>
+            )}
+          </form>
         </div>
-      )}
+      </div>
     </>
   );
 }

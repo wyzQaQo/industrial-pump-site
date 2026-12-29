@@ -1,0 +1,372 @@
+{
+  "locale": "de",
+  "brand": {
+    "name": "100Pumps",
+    "tagline": "Schlamm- & Keramikpumpen",
+    "marquee": "SiC-Keramik-Schlammpumpen für Lithiumsole • Warman AH/HH/GH-kompatible Nassseiten • A05 Hartguss (27 % Cr) • ISO 9001 Prüfung • Angebot in 24 Std.",
+    "trademarkDisclaimer": "Warman ist eine eingetragene Marke von Weir Minerals. Modellbezeichnungen dienen ausschließlich dem Maß- und Kompatibilitätsvergleich.",
+    "whatsappPrefill": "Guten Tag, ich benötige ein technisches Angebot von 100Pumps für Schlamm- bzw. Keramik-Schlammpumpen."
+  },
+  "nav": {
+    "pumps": "Pumpen",
+    "pumpsCeramic": "SiC-Keramikpumpen (SC)",
+    "pumpsAH": "Schlammpumpen (AH)",
+    "pumpsHH": "Hochdruckpumpen (HH)",
+    "pumpsGH": "Kies- & Baggerpumpen (GH)",
+    "pumpsSP": "Vertikale Sumpfpumpen (SP)",
+    "solutions": "Lösungen",
+    "parts": "Verschleißteile",
+    "partsCeramic": "SiC-Keramik-Nassseiten",
+    "partsImpellers": "Laufräder (A05 / R55)",
+    "partsLiners": "Spiralgehäuse-Auskleidung",
+    "partsSeals": "Wellen & Dichtungen",
+    "industries": "Branchen",
+    "resources": "Dokumentation",
+    "about": "Über uns",
+    "factory": "Fertigung",
+    "contact": "Kontakt",
+    "downloadCatalog": "Technische Daten",
+    "requestQuote": "Angebot anfordern",
+    "home": "Startseite",
+    "privacy": "Datenschutz",
+    "terms": "AGB",
+    "languageLabel": "Sprache wechseln"
+  },
+  "meta": {
+    "homeTitle": "Schlammpumpen & SiC-Keramikpumpen für Industrie | 100Pumps",
+    "homeDesc": "Schwerlast-Schlammpumpen (AH/HH/GH) und SiC-Keramik-Schlammpumpen für Lithiumsole & Hydrometallurgie. ISO-9001-Prüfung, Angebot in 24 Std.",
+    "pumpsTitle": "Schlammpumpen- & SiC-Keramikpumpen-Katalog | 100Pumps",
+    "pumpsDesc": "Vergleichen Sie AH-, HH-, GH-, SP-Schlammpumpen sowie SC-Siliziumkarbid-Pumpen für Lithiumsole, Säurelaugung, Bergbau und Nassbaggerei.",
+    "partsTitle": "Schlammpumpen-Verschleißteile & SiC-Keramik-Kits | 100Pumps",
+    "partsDesc": "Austauschbare A05-Hochchrom-Laufräder, Spiralgehäuse, R55-Gummiteile und SiC-Keramik-Nassseiten mit Werkstoffprüfung direkt ab Werk.",
+    "solutionsTitle": "Pumpenlösungen für Bergbau, Lithiumsole & Säure | 100Pumps",
+    "solutionsDesc": "Ausgelegte Schlammpumpensysteme für DLE-Lithiumsole, HPAL-Säurelaugung, Erzaufbereitung, Kohlewäsche und Kiesbaggerei. Fordern Sie Ihr Angebot an.",
+    "industriesTitle": "Industriebranchen für Schwerlast-Schlammpumpen | 100Pumps",
+    "industriesDesc": "Pumpenauslegung für Lithiumsole-Gewinnung, Hydrometallurgie, Erzbergbau, Nassbaggerei, REA-Gips und Kieswerke. Technische Beratung in 24 Std.",
+    "resourcesTitle": "Pumpenkennlinien, Werkstofftabellen & Datenblätter | 100Pumps",
+    "resourcesDesc": "H-Q-Kennlinien, Werkstoffvergleich A05 vs. R55 vs. SiC-Keramik, Installations-Checklisten und Ersatzteil-Querverweise für Anlagenplaner.",
+    "aboutTitle": "Über 100Pumps | Schwerlast- & Keramik-Schlammpumpen",
+    "aboutDesc": "Erfahren Sie, wie 100Pumps Hartguss- und Siliziumkarbid-Schlammpumpen mit Spektrometerprüfung und Hydrauliktest nach ISO 9906 fertigt.",
+    "factoryTitle": "Gießerei, CNC-Bearbeitung & Keramik-Auskleidung | 100Pumps",
+    "factoryDesc": "Einblick in unsere Fertigung: Induktionsgießerei, 5-Achs-CNC, SiC-Keramikbindung, Härteprüfung und geschlossener Hydraulik-Prüfstand.",
+    "contactTitle": "Technisches Angebot für Schlammpumpen anfordern | 100Pumps",
+    "contactDesc": "Senden Sie Förderstrom, Förderhöhe, pH-Wert oder Ersatzteilnummer an sales@100pumps.com oder WhatsApp +1 (786) 408-2951 für ein Angebot in 24 Std.",
+    "privacyTitle": "Datenschutzerklärung | 100Pumps",
+    "privacyDesc": "Informationen zum Umgang mit technischen Anfragen und Kontaktdaten auf 100pumps.com gemäß geltenden Datenschutzstandards.",
+    "termsTitle": "Allgemeine Geschäftsbedingungen | 100Pumps",
+    "termsDesc": "Nutzungs- und Lieferbedingungen, technische Hinweise und Gewährleistungsregeln für Pumpenlieferungen durch 100Pumps."
+  },
+  "hero": {
+    "eyebrow": "Direkte Industriepumpen-Technik",
+    "titleLead": "Schwerlast-",
+    "titleAccent": "Schlamm- & SiC-Keramik",
+    "titleEnd": "Industriepumpen",
+    "subtitle": "Warman-kompatible AH/HH/GH-Schlammpumpen sowie unsere neue SC-Baureihe mit Siliziumkarbid-Keramikauskleidung für Lithiumsole-Förderung (DLE) und saure Hydrometallurgie.",
+    "ctaPrimary": "Technisches Angebot anfordern",
+    "ctaSecondary": "Keramik- & Schlammpumpen ansehen",
+    "heroImageAlt": "Schwerlast-Kreisel-Schlammpumpe mit geteiltem Panzergehäuse auf Grundrahmen",
+    "stats": [
+      { "value": "pH 0,5–14", "label": "SiC-Keramikbereich" },
+      { "value": "HRC 58–63", "label": "A05 Hochchromguss" },
+      { "value": "100 %", "label": "Maßprüfung" },
+      { "value": "24 Std.", "label": "Angebotszeit" }
+    ]
+  },
+  "blueOceanBanner": {
+    "badge": "Spezial-Baureihe",
+    "title": "SiC-Keramik-Schlammpumpen für Lithiumsole & Hydrometallurgie",
+    "subtitle": "Reaktionsgebundene und gesinterte SiC-Nassseiten übertreffen Duplexstahl und Gummi in chloridreichen Salar-Solen (250.000 ppm TDS), DLE-Kreisläufen sowie HPAL- und SX-EW-Säuresuspensionen.",
+    "cta": "SC-Keramik-Baureihe ansehen",
+    "highlights": [
+      "Siliziumkarbid-Härte Mohs 9,2 gegen starken Abrieb",
+      "Vollständige Korrosionsbeständigkeit von pH 0,5 bis 14",
+      "Optional vollständig metallfreie medienberührte Nassseite",
+      "Doppelte SiC/SiC-Kartuschendichtung mit FFKM-Elastomeren"
+    ]
+  },
+  "sections": {
+    "productsEyebrow": "Produktprogramm",
+    "productsTitle": "Keramik- &",
+    "productsTitleAccent": "Schwerlast-Schlammpumpen",
+    "productsDesc": "Ausgelegt für den 24/7-Dauerbetrieb in Erzaufbereitung, Lithiumsole-Gewinnung, Nassbaggerei und Rückstandsförderung. Jede Pumpe wird maßlich und hydraulisch geprüft.",
+    "viewAllModels": "Alle 12 Kernmodelle vergleichen",
+    "solutionsEyebrow": "Prozesslösungen",
+    "solutionsTitle": "Ausgelegt für",
+    "solutionsTitleAccent": "abrasive & korrosive Medien",
+    "solutionsDesc": "Passen Sie Metallurgie oder SiC-Keramikauskleidung präzise an Kornhärte, Feststoffdichte, Chloridgehalt und Betriebstemperatur an.",
+    "pdpEyebrow": "Technisches Profil — 6/4E-SC",
+    "pdpTitleAccent": "6/4E-SC",
+    "pdpTitleRest": "SiC-Keramik-Schlammpumpe für Lithiumsole",
+    "pdpDesc": "Entwickelt für Direct-Lithium-Extraction-Kreisläufe (DLE), Spodumen-Säurelaugung und hochkorrosive Salzschlämme, bei denen Hartguss rasch Lochfraß erleidet.",
+    "pdpCurveTitle": "Hydraulische H-Q-Kennlinie",
+    "pdpSpecTitle": "Zentrale Konstruktionsdaten",
+    "pdpInspectCta": "Vollständiges Datenblatt öffnen",
+    "trustEyebrow": "Qualitäts- & Werkstoffkontrolle",
+    "trustTitle": "Verifizierte",
+    "trustTitleAccent": "Prozesszuverlässigkeit",
+    "trustDesc": "Jedes Gussteil und jede gesinterte Keramik-Auskleidung wird vor der Montage metallurgisch, maßlich und auf dem Prüfstand dokumentiert kontrolliert.",
+    "partsEyebrow": "Austausch-Ersatzteile",
+    "partsTitle": "Hochchrom- & SiC-",
+    "partsTitleAccent": "Verschleißteile",
+    "partsDesc": "Passgenaue Laufräder, Spiralgehäuse-Auskleidungen, Saugplatten, Wellen und Kartuschendichtungen nach gängigen OEM-Teilenummern.",
+    "viewAllParts": "Gesamten Verschleißteil-Katalog öffnen",
+    "faqTitle": "Häufige Fragen zur Pumpenauslegung",
+    "faqSubtitle": "Praxisorientierte Entscheidungshilfe zwischen A05-Hochchromguss, R55-Naturkautschuk und gesinterter SiC-Keramik."
+  },
+  "trustMetrics": [
+    { "value": "A05 / SiC", "label": "Eigene Werkstoffprüfung" },
+    { "value": "ISO 9906", "label": "Hydraulik-Prüfstand" },
+    { "value": "27 % Cr", "label": "Spektrometer-Nachweis" },
+    { "value": "Mohs 9,2", "label": "SiC-Keramikhärte" },
+    { "value": "100 %", "label": "Maß- & Passungskontrolle" },
+    { "value": "24 Std.", "label": "Technische Angebotsfrist" }
+  ],
+  "faqItems": [
+    {
+      "q": "Wann empfiehlt sich eine SiC-Keramik-Schlammpumpe statt A05-Hochchromguss?",
+      "a": "Wählen Sie die SC-Baureihe mit reaktionsgebundenem oder gesintertem Siliziumkarbid immer dann, wenn scharfkantige Feststoffe mit niedrigem pH-Wert (<4,5), hohen Chloridkonzentrationen (z. B. Lithiumsole bis 250.000 ppm TDS) oder oxidierenden Säuren zusammentreffen. A05-Hartguss eignet sich ideal für neutrale bis alkalische Erzschlämme (pH 5–12), während SiC Korrosion ausschließt und Mohs-9,2-Standzeiten bietet."
+    },
+    {
+      "q": "Sind 100Pumps-Verschleißteile der Baureihen AH, HH, GH und SP mit Warman-Pumpen austauschbar?",
+      "a": "Ja. Laufräder, Spiralgehäuse, Saugplatten, Gehäusedeckel-Einsätze und Wellenschutzhülsen werden CNC-bearbeitet und vor dem Versand auf Passgenauigkeit geprüft."
+    },
+    {
+      "q": "Welche Betriebsdaten benötigen Sie für eine präzise Auslegung und Angebotserstellung?",
+      "a": "Bitte senden Sie uns Förderstrom (m³/h), Förderhöhe (m), Schlammdichte (SG), Feststoffanteil (Gew.-%), maximale Korngröße (mm), pH-Wert, Säure-/Chloridgehalt und Temperatur (°C). Unsere Ingenieure senden Ihnen binnen 24 Stunden Kennlinie und Werkstoffempfehlung."
+    },
+    {
+      "q": "Welche Wellenabdichtungen stehen für korrosive Lithiumsole und Säureschlämme zur Verfügung?",
+      "a": "Für leckagefreie Chemie- und Soleprozesse liefern wir doppelte SiC/SiC-Kartuschen-Gleitringdichtungen (API Plan 52/53A) mit FFKM- oder FKM-Elastomeren sowie Expeller- und Stopfbuchsdichtungen für klassische Bergbauschlämme."
+    }
+  ],
+  "cta": {
+    "headline": "Senden Sie uns Ihre Prozessdaten oder OEM-Teilenummer.",
+    "subheadline": "Sie erhalten Ihr abgestimmtes Angebot innerhalb von 24 Stunden.",
+    "desc": "Teilen Sie Förderstrom, Förderhöhe, Medium oder Teilenummer mit. Unser Ingenieurteam liefert Auslegung, Werkstoffempfehlung, Preis und Lieferzeit.",
+    "btnRfq": "Technische Anfrage senden",
+    "btnEmail": "E-Mail an sales@100pumps.com",
+    "btnWhatsapp": "WhatsApp +1 (786) 408-2951",
+    "badges": [
+      "Antwort innerhalb von 24 Std.",
+      "Hydraulische Auslegung inklusive",
+      "Exportgerechte Verpackung",
+      "Vertrauliche Projektprüfung"
+    ]
+  },
+  "labels": {
+    "flow": "Max. Förderstrom",
+    "head": "Max. Förderhöhe",
+    "inlet": "Saugstutzen",
+    "outlet": "Druckstutzen",
+    "speed": "Max. Drehzahl",
+    "materials": "Nassseiten-Werkstoffe",
+    "phRange": "pH-Einsatzbereich",
+    "maxTemp": "Max. Temperatur",
+    "recommended": "Empfohlen",
+    "fits": "Passend für",
+    "challenges": "Prozessanforderungen",
+    "benefits": "Technische Vorteile",
+    "specsTitle": "Technische Spezifikationen",
+    "applicationsTitle": "Typische Anwendungen",
+    "selectionGuide": "Werkstoff- & Auslegungshinweise",
+    "inStock": "Projektfertigung & Kernlager",
+    "blueOceanTag": "SC-Keramik-Spezialreihe",
+    "modelsCount": "Modelle",
+    "allSeries": "Alle Baureihen",
+    "requestModelQuote": "Angebot & Kennlinie anfordern für",
+    "getPriceLeadTime": "Preis & Lieferzeit anfragen",
+    "backToCatalog": "Zurück zum Pumpenkatalog"
+  },
+  "materialMatrix": {
+    "title": "Werkstoff-Auswahlmatrix für Nassseiten",
+    "subtitle": "Technischer Vergleich der wichtigsten Verschleiß- und Korrosionsschutzwerkstoffe.",
+    "cols": ["Werkstoff", "Härte", "pH-Fenster", "Chlorid / Säure", "Haupteinsatz"],
+    "rows": [
+      ["SiC-Keramik (SC-Serie)", "Mohs 9,2", "pH 0,5–14", "Beständig (bis 250.000 ppm TDS)", "Lithiumsole (DLE), HPAL/SX-EW-Säurelaugung, feiner Quarzschlamm"],
+      ["A05 Hochchrom (27 % Cr)", "HRC 58–63", "pH 5–12", "Begrenzt bei niedrigem pH + Cl⁻", "Gold-/Kupfererz-Mühlenauslauf, Eisenerz, Zyklonspeisung, Kies"],
+      ["R55 Naturkautschuk", "55 ± 5 Shore A", "pH 3–11", "Gute Säurebeständigkeit (<75 °C)", "Feinkörnige Schlämme, Flotation, Feinkohle, REA-Kalkstein"],
+      ["Duplex 2507 / CD4MCu", "260–310 HB", "pH 1–13", "Hohe Lochfraßresistenz (PREN >40)", "Korrosive Chemieschlämme, Phosphorsäure, heiße Solen"]
+    ]
+  },
+  "contact": {
+    "eyebrow": "Direkter Ingenieurkontakt",
+    "title": "Technisches",
+    "titleAccent": "Angebot anfordern",
+    "subtitle": "Übermitteln Sie Ihre Betriebsdaten oder OEM-Teilenummer. Unser Team antwortet innerhalb von 24 Stunden mit Auslegung, Werkstoffvorschlag und EXW/FOB/CIF-Preisen.",
+    "formTitle": "Formular für technische Anfragen",
+    "name": "Vollständiger Name *",
+    "namePh": "Dr. Lukas Weber",
+    "nameErr": "Bitte geben Sie Ihren vollständigen Namen an.",
+    "company": "Unternehmen / Werk *",
+    "companyPh": "Rheinische Aufbereitungstechnik GmbH",
+    "companyErr": "Bitte geben Sie Ihr Unternehmen oder Projekt an.",
+    "email": "Geschäftliche E-Mail *",
+    "emailPh": "einkauf@ihr-unternehmen.de",
+    "emailErr": "Bitte geben Sie eine gültige geschäftliche E-Mail-Adresse ein.",
+    "phone": "Telefon / WhatsApp",
+    "phonePh": "+1 (786) 408-2951",
+    "country": "Projektland",
+    "countryPh": "Deutschland / Österreich / Schweiz",
+    "model": "Pumpenmodell oder OEM-Teilenummer",
+    "modelPh": "z. B. 6/4E-SC Keramik, 8/6E-AH, F6147A05",
+    "reqs": "Prozess- & Förderdaten *",
+    "reqsPh": "Förderstrom (m³/h), Förderhöhe (m), Dichte (SG), Feststoffanteil %, pH-Wert, Chlorid-/Säureanteil, Temperatur (°C), Stückzahl...",
+    "reqsErr": "Bitte beschreiben Sie Förderdaten oder gewünschte Teilenummern.",
+    "submit": "Technische Anfrage absenden",
+    "sending": "Anfrage wird vorbereitet...",
+    "sentTitle": "Technische Anfrage vorbereitet",
+    "sentDesc": "Vielen Dank. Für eine sofortige Bearbeitung klicken Sie bitte unten, um Ihre ausgefüllten Daten direkt per E-Mail oder WhatsApp an unser Vertriebsteam zu senden.",
+    "openMail": "Per E-Mail senden (sales@100pumps.com)",
+    "openWa": "Per WhatsApp senden (+1 (786) 408-2951)",
+    "directTitle": "Direkte Kontaktwege",
+    "emailLabel": "Technischer Vertrieb (E-Mail)",
+    "whatsappLabel": "WhatsApp-Direktkontakt",
+    "whatsappStatus": "Schnelle Rückmeldung · Ingenieur-Support",
+    "workflowTitle": "Ablauf Ihrer Anfrage",
+    "workflowSteps": [
+      "Prüfung von Förderdaten und Medien-Chemie durch unsere Anwendungstechnik",
+      "Abgleich von H-Q-Kennlinie und optimalem Nassseiten-Werkstoff",
+      "Formelles Angebot mit Zeichnung, Lieferzeit und Incoterms binnen 24 Std.",
+      "Prüfplan (Werkstoffzeugnis + ISO 9906 Test) bei Auftragserteilung"
+    ]
+  },
+  "popover": {
+    "buttonLabel": "Schnellanfrage",
+    "title": "Schnellanfrage Pumpen",
+    "subtitle": "Direktkontakt zum technischen Vertrieb von 100Pumps",
+    "emailCta": "E-Mail: sales@100pumps.com",
+    "waCta": "WhatsApp: +1 (786) 408-2951",
+    "divider": "Oder Kurzdaten übermitteln",
+    "emailPlaceholder": "Geschäftliche E-Mail *",
+    "modelPlaceholder": "Modell / Teilenummer (z. B. 6/4E-SC)",
+    "notePlaceholder": "Förderstrom (m³/h), Höhe (m), pH-Wert *",
+    "submit": "Schnellanfrage vorbereiten",
+    "sentNote": "Bereit — klicken Sie oben auf E-Mail oder WhatsApp zum direkten Versand.",
+    "close": "Schnellanfrage schließen"
+  },
+  "footer": {
+    "desc": "Direkte Konstruktion und Lieferung von Warman-kompatiblen Schlammpumpen, Hochchrom-Verschleißteilen und SiC-Keramikpumpen für Lithiumsole und Hydrometallurgie.",
+    "colProducts": "Pumpen-Baureihen",
+    "colParts": "Verschleißteile",
+    "colSolutions": "Anwendungen",
+    "colContact": "Direktkontakt",
+    "copyright": "100Pumps Industrial. Alle Rechte vorbehalten.",
+    "allModels": "Alle Pumpenmodelle →",
+    "allParts": "Gesamter Ersatzteilkatalog →",
+    "allSolutions": "Alle Branchenlösungen →",
+    "location": "Weltweiter Export & Projektlogistik"
+  },
+  "about": {
+    "eyebrow": "Technik & Werkstoffkompetenz",
+    "title": "Über",
+    "titleAccent": "100Pumps",
+    "intro": "100Pumps liefert Schwerlast-Kreisel-Schlammpumpen, SiC-Keramik-Hydrometallurgiepumpen und präzisionsgefertigte Verschleißteile für dauerhaften Abrasions- und Korrosionsbetrieb.",
+    "storyTitle": "Konstruiert für hohe Anlagenverfügbarkeit",
+    "storyParagraphs": [
+      "Erzaufbereitungsanlagen, Lithiumsole-Betreiber und Nassbaggereien stehen vor derselben Herausforderung: vorzeitiger Nassseitenverschleiß durch kombinierte Abrasion und chemische Korrosion.",
+      "Unsere Fertigung beginnt bei der Werkstoff- und Keramikauswahl. A05-Hochchromguss wird per Spektrometer auf 26–28 % Chromgehalt geprüft und auf HRC 58–63 wärmebehandelt. Für Säurelaugung und chloridreiche Lithiumsolen bieten unsere SC-Keramiknassseiten aus Siliziumkarbid eine Härte von Mohs 9,2 bei pH 0,5–14.",
+      "Jede Pumpe und jedes Ersatzteil durchläuft vor der Auslieferung eine Maßprüfung sowie hydraulische Kennlinienkontrollen auf unserem Prüfstand."
+    ],
+    "storyPunch": "Präzise Nassseiten. Dokumentierte Werkstoffe. Hohe Verfügbarkeit.",
+    "qaTitle": "Qualitätssicherung",
+    "qaItems": [
+      { "title": "Qualitätssystem nach ISO 9001", "desc": "Lückenlose Schmelzen-Rückverfolgbarkeit bis zur Exportverpackung." },
+      { "title": "Hydraulikprüfung nach ISO 9906", "desc": "Messung von Förderstrom, Förderhöhe, Leistung und Wirkungsgrad." },
+      { "title": "Spektrometer- & Härteprüfung", "desc": "Verifizierte Cr/Mo/Ni-Analyse und Rockwell-/Brinell-Prüfung pro Charge." },
+      { "title": "SiC-Keramik-Verbundprüfung", "desc": "Ultraschall- und Druckprüfung für gepanzerte Keramik-Spiralgehäuse." }
+    ],
+    "ctaTitle": "Fertigung & Prüfablauf im Detail",
+    "ctaDesc": "Lernen Sie unseren Ablauf von Gießerei und CNC-Bearbeitung über Keramikbindung bis zum Hydraulik-Prüfstand kennen.",
+    "ctaBtn": "Zur Fertigungsübersicht →"
+  },
+  "factory": {
+    "eyebrow": "Produktion & Prüftechnik",
+    "title": "Fertigung",
+    "titleAccent": "& Prüfablauf",
+    "intro": "Nachvollziehbare Qualität in jedem Schritt — von der Induktionsgießerei und SiC-Keramikauskleidung über 5-Achs-CNC-Bearbeitung bis zur Prüfstandsabnahme.",
+    "imageAlt": "CNC-Bearbeitung und Montagehalle für industrielle Schwerlast-Schlammpumpen",
+    "stages": [
+      {
+        "title": "Induktionsgießerei & Legierungskontrolle",
+        "desc": "Guss von A05-Hochchrom-Hartguss (27 % Cr), A49-Korrosionslegierung, Sphäroguss-Panzergehäusen und Duplex-Edelstahl mit Spektrometerkontrolle jeder Schmelze.",
+        "specs": ["26–28 % Cr Spektrometerprüfung", "Gesteuerte Wärmebehandlung", "Volle Chargen-Rückverfolgbarkeit"]
+      },
+      {
+        "title": "SiC-Keramik-Nassseitenfertigung",
+        "desc": "Präzise Einbettung reaktionsgebundener (SiSiC) und gesinterter Siliziumkarbid-Einsätze in geteilte Sphärogussgehäuse für Lithiumsole und Säureprozesse.",
+        "specs": ["Keramikhärte Mohs 9,2", "Beständig gegen pH 0,5–14", "Temperaturwechsel ΔT 120 °C"]
+      },
+      {
+        "title": "CNC-Bearbeitung & Passungsprüfung",
+        "desc": "Mehrachsige CNC-Bearbeitung von Laufrädern, Wellenschutzhülsen, Lagergehäusen und Flanschen für 100 % maßliche OEM-Austauschbarkeit.",
+        "specs": ["Toleranzprüfung ISO 2768-mK", "Dynamisches Auswuchten", "Wellenrundlauf < 0,02 mm/m"]
+      },
+      {
+        "title": "Metallurgie- & ZfP-Kontrolle",
+        "desc": "Chargenprüfung mit Rockwell-/Brinell-Härtemessung, Ultraschall-Wanddickenmessung, Farbeindringprüfung und hydrostatischem Gehäusetest.",
+        "specs": ["A05 Härte HRC 58–63", "1,5-facher hydrostatischer Drucktest", "Digitale Prüfdokumentation"]
+      },
+      {
+        "title": "Geschlossener Hydraulik-Prüfstand",
+        "desc": "Aufzeichnung von H-Q-Kennlinie, Wellenleistung, Wirkungsgrad und Schwingungswerten gemäß ISO 9906 vor Versandfreigabe.",
+        "specs": ["Digitales H-Q-Prüfprotokoll", "Lager- & Schwingungskontrolle", "Video-Abnahme auf Wunsch"]
+      },
+      {
+        "title": "Exportverpackung & Weltweiter Versand",
+        "desc": "VCI-Korrosionsschutz, Flanschabdeckungen und ISPM-15-konforme Exportkisten für See- und Luftfracht.",
+        "specs": ["ISPM-15 Exportverpackung", "Vollständige Prüfzeugnisse", "Express-Ersatzteilversand"]
+      }
+    ],
+    "auditTitle": "Prüfberichte oder Video-Abnahme vereinbaren",
+    "auditDesc": "Gerne koordinieren wir unabhängige Abnahmen sowie Live-Video-Prüfstandstests für Ihre Projektpumpen.",
+    "auditBtn": "Technischen Termin anfragen"
+  },
+  "resources": {
+    "eyebrow": "Technische Unterlagen",
+    "title": "Technische",
+    "titleAccent": "Dokumentation",
+    "intro": "Auslegungshilfen, Werkstoffmatrizen für Lithiumsole und Erzschlämme, H-Q-Kennlinien sowie Wartungschecklisten für Ingenieure und Einkäufer.",
+    "requestPacket": "Unterlagen anfordern",
+    "groups": [
+      {
+        "category": "Baureihen-Datenblätter",
+        "items": [
+          { "name": "SC-Keramikpumpen Datenblatt", "desc": "SiC-Spezifikationen für Lithiumsole (DLE) und Säurelaugung", "meta": "Datenblatt · SC-Serie" },
+          { "name": "AH-Schlammpumpen Katalog", "desc": "Maßblätter, H-Q-Felder und Stücklisten der AH-Baureihe", "meta": "Katalog · AH-Serie" },
+          { "name": "HH-Hochdruckpumpen Datenblatt", "desc": "Mehrstufenfähige Pumpen für lange Rückstandsleitungen", "meta": "Datenblatt · HH-Serie" },
+          { "name": "GH-Kies- & SP-Sumpfpumpen", "desc": "Großer Kugeldurchgang und vertikale Sumpfausführungen", "meta": "Katalog · GH & SP" }
+        ]
+      },
+      {
+        "category": "Auslegung & Querverweise",
+        "items": [
+          { "name": "Werkstoffvergleich A05 / R55 / SiC", "desc": "Einsatzgrenzen für pH, Chlorid-TDS, Korngröße und Temperatur", "meta": "Werkstoff-Leitfaden" },
+          { "name": "OEM-Teilenummern-Querverweis", "desc": "Zuordnung für Laufräder, Spiralgehäuse, Saugplatten und Dichtungen", "meta": "Referenzliste" },
+          { "name": "Auslegung Schlammdichte & Reibung", "desc": "Berechnungshilfe für Förderhöhe und Leistungsfaktor", "meta": "Auslegungshilfe" },
+          { "name": "Gleitringdichtungen für Sole & Säure", "desc": "API-Plan 52/53A Sperrflüssigkeitssysteme für Chemiepumpen", "meta": "Dichtungsleitfaden" }
+        ]
+      }
+    ],
+    "ctaTitle": "Benötigen Sie EN-10204-3.1-Zeugnisse oder STEP-Zeichnungen?",
+    "ctaDesc": "Fordern Sie 2D/3D-CAD-Zeichnungen, drehzahlspezifische H-Q-Kennlinien und Werkstoffprüfzeugnisse direkt bei unserem Ingenieurteam an.",
+    "ctaBtn": "Dokumentenpaket anfordern"
+  },
+  "industriesPage": {
+    "eyebrow": "Branchenkompetenz",
+    "title": "Industrie-",
+    "titleAccent": "Branchen",
+    "intro": "Von Lithiumsole-Anlagen und hydrometallurgischen Raffinerien bis zum Erzbergbau und der Nassbaggerei liefern wir präzise abgestimmte Pumpenlösungen.",
+    "ctaTitle": "Unsicher bei der Werkstoff- oder Pumpenwahl?",
+    "ctaDesc": "Übermitteln Sie uns Ihre Medienanalyse, Feststoffkonzentration und Förderhöhe für eine fundierte Auslegungsempfehlung.",
+    "ctaBtn": "Anwendungsprüfung anfordern"
+  },
+  "legal": {
+    "updated": "Stand: Dezember 2026",
+    "privacyIntro": "Wenn Sie über 100pumps.com eine technische Angebotsanfrage senden, verarbeiten wir ausschließlich die von Ihnen angegebenen Kontakt- und Projektdaten (Name, Unternehmen, geschäftliche E-Mail, Telefon/WhatsApp, Projektland sowie Pumpenspezifikationen).",
+    "privacyUse": "Ihre Angaben dienen ausschließlich der Erstellung technischer Angebote, der Ingenieurberatung und der Auftragsabwicklung. Eine Weitergabe zu Werbezwecken an Dritte findet nicht statt.",
+    "privacyContact": "Für Auskunft, Berichtigung oder Löschung Ihrer Daten wenden Sie sich bitte an sales@100pumps.com oder WhatsApp +1 (786) 408-2951.",
+    "termsIntro": "Alle auf 100pumps.com veröffentlichten Spezifikationen, Kennlinien und Werkstofftabellen dienen der technischen Orientierung. Verbindliche Auslegungsdaten und Maße werden im formellen Angebot bestätigt.",
+    "termsIp": "Warman ist eine eingetragene Marke von Weir Minerals. Kompatibilitätsangaben auf 100pumps.com bezeichnen ausschließlich maßliche Austauschbarkeit ohne Herstellerbindung.",
+    "termsContact": "Für kaufmännische Fragen oder Gewährleistungsthemen kontaktieren Sie bitte sales@100pumps.com oder WhatsApp +1 (786) 408-2951."
+  }
+}
