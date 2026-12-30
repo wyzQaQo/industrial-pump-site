@@ -66,7 +66,7 @@ export function PartsView({ locale }: PartsViewProps) {
               {/* Anchor helper for category jumps */}
               <span id={part.anchorGroup} className="sr-only" />
 
-              <div className="relative h-48 bg-bg-deep border-b border-border-subtle overflow-hidden">
+              <div className="relative aspect-[4/3] bg-bg-deep border-b border-border-subtle overflow-hidden">
                 <img
                   src={part.image}
                   alt={part.imageAlt[locale]}

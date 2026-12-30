@@ -40,7 +40,7 @@ export function Solutions({ locale }: SolutionsProps) {
                     : "border-border-subtle hover:border-brand-blue/40"
                 }`}
               >
-                <div className="relative h-40 bg-bg-deep overflow-hidden border-b border-border-subtle">
+                <div className="relative aspect-[4/3] bg-bg-deep overflow-hidden border-b border-border-subtle">
                   <img
                     src={sol.image}
                     alt={sol.imageAlt[locale]}

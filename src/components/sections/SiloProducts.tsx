@@ -54,7 +54,7 @@ export function SiloProducts({ locale }: SiloProductsProps) {
                 }`}
               >
                 {/* Real industrial pump photograph */}
-                <div className="relative h-48 bg-bg-deep overflow-hidden border-b border-border-subtle">
+                <div className="relative aspect-[4/3] bg-bg-deep overflow-hidden border-b border-border-subtle">
                   <img
                     src={model.image}
                     alt={model.imageAlt[locale]}

@@ -48,7 +48,7 @@ export function IndustriesView({ locale }: IndustriesViewProps) {
                 width={640}
                 height={360}
                 loading="lazy"
-                className="w-full h-44 object-cover border-b border-border-subtle"
+                className="w-full aspect-[4/3] object-cover border-b border-border-subtle"
               />
               <div className="p-6 flex-1 flex flex-col">
                 <h2 className="text-base font-bold text-text-primary mb-2">{ind.title[locale]}</h2>

@@ -91,7 +91,7 @@ export function PumpsView({ locale }: PumpsViewProps) {
                           : "border-border-subtle hover:border-brand-orange/45"
                       }`}
                     >
-                      <div className="relative h-44 bg-bg-deep border-b border-border-subtle overflow-hidden">
+                      <div className="relative aspect-[4/3] bg-bg-deep border-b border-border-subtle overflow-hidden">
                         <img
                           src={model.image}
                           alt={model.imageAlt[locale]}

@@ -37,7 +37,7 @@ export function WearParts({ locale }: WearPartsProps) {
                 href={localePath(locale, `/parts#${part.slug}`)}
                 className="group flex flex-col h-full bg-bg-card border border-border-subtle rounded-xl overflow-hidden hover:border-brand-orange/45 transition-all duration-300 hover:-translate-y-1"
               >
-                <div className="relative h-44 bg-bg-deep border-b border-border-subtle overflow-hidden">
+                <div className="relative aspect-[4/3] bg-bg-deep border-b border-border-subtle overflow-hidden">
                   <img
                     src={part.image}
                     alt={part.imageAlt[locale]}
