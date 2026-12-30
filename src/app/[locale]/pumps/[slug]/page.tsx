@@ -4,9 +4,6 @@ import { PumpDetailView } from "@/components/pages/PumpDetailView";
 import { pumpModels } from "@/data/pumps";
 import { NON_DEFAULT_LOCALES, isNonDefaultLocale } from "@/lib/i18n";
 import { buildPumpDetailMetadata } from "@/lib/seo";
-
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return NON_DEFAULT_LOCALES.flatMap((locale) =>
     pumpModels.map((model) => ({ locale, slug: model.slug }))

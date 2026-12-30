@@ -3,9 +3,6 @@ import { notFound } from "next/navigation";
 import { FactoryView } from "@/components/pages/FactoryView";
 import { NON_DEFAULT_LOCALES, getDictionary, isNonDefaultLocale } from "@/lib/i18n";
 import { buildPageMetadata } from "@/lib/seo";
-
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return NON_DEFAULT_LOCALES.map((locale) => ({ locale }));
 }

@@ -10,9 +10,6 @@ import {
   isNonDefaultLocale,
 } from "@/lib/i18n";
 import { BRAND_NAME, OG_IMAGE_PATH, SITE_URL, buildAbsoluteUrl } from "@/lib/seo";
-
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return NON_DEFAULT_LOCALES.map((locale) => ({ locale }));
 }
