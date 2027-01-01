@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="100pumps Heavy Slurry Pump Logo">
+  <circle cx="32" cy="34" r="24" fill="#18181B" stroke="#E85C1A" stroke-width="3.2"/>
+  <rect x="30" y="4" width="22" height="12" rx="2" fill="#E85C1A"/>
+  <rect x="48" y="2" width="5" height="16" rx="1" fill="#F8FAFC"/>
+  <circle cx="32" cy="34" r="14" fill="none" stroke="#F8FAFC" stroke-width="2.6"/>
+  <path d="M32 20 Q41 26 32 34 Q23 42 32 48 M18 34 Q26 25 32 34 Q38 43 46 34" fill="none" stroke="#F97316" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="32" cy="34" r="4.5" fill="#F8FAFC"/>
+</svg>

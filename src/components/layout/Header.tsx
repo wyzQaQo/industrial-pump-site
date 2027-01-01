@@ -98,9 +98,13 @@ export function Header({ locale }: HeaderProps) {
         >
           {/* Brand Logo */}
           <Link href={localePath(locale, "/")} className="flex items-center gap-3 group shrink-0">
-            <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-brand-orange to-brand-orange-hover flex items-center justify-center font-black text-white text-sm tracking-tight shadow-[0_0_16px_rgba(232,92,26,0.35)] group-hover:shadow-[0_0_24px_rgba(232,92,26,0.5)] transition-shadow duration-300">
-              100P
-            </div>
+            <img
+              src="/logo.svg"
+              alt="100Pumps industrial slurry pump logo"
+              width={36}
+              height={36}
+              className="w-9 h-9 shrink-0"
+            />
             <div className="hidden sm:block">
               <div className="text-sm font-bold text-text-primary leading-tight tracking-tight">
                 100<span className="text-brand-orange">Pumps</span>
